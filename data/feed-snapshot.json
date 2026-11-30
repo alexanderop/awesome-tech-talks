@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T05:23:08.493Z",
+  "generatedAt": "2026-11-30T05:26:15.778Z",
   "sources": [
     {
       "name": "Alexander Opalic",
@@ -232,6 +232,48 @@
   ],
   "items": [
     {
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "date": "2026-11-29T23:58:09.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "date": "2026-11-29T22:28:22.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "Finalist",
+      "url": "https://www.finalist.works/iphone-duo-planner/?utm_source=df-nov-2026",
+      "date": "2026-11-29T22:07:57.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "Ladybird Is Now in Alpha",
+      "url": "https://ladybird.org/posts/alpha/",
+      "date": "2026-11-29T18:00:05.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "My Favourite Black Friday Deals",
+      "url": "https://www.joshwcomeau.com/blog/black-friday-2026/",
+      "date": "2026-11-29T12:15:00.000Z",
+      "source": "Josh W. Comeau",
+      "sourceUrl": "https://www.joshwcomeau.com"
+    },
+    {
+      "title": "Just pick the smarter model",
+      "url": "https://seangoedecke.com/just-pick-the-smarter-model/",
+      "date": "2026-11-29T00:00:00.000Z",
+      "source": "Sean Goedecke",
+      "sourceUrl": "https://www.seangoedecke.com"
+    },
+    {
       "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "date": "2026-11-28T17:45:40.000Z",
@@ -244,6 +286,20 @@
       "date": "2026-11-28T06:28:23.000Z",
       "source": "Simon Willison",
       "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "datasette-charts 0.5a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+      "date": "2026-11-28T02:50:55.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "Bob’s Company",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "date": "2026-11-28T00:00:00.000Z",
+      "source": "Armin Ronacher's Thoughts and Writings",
+      "sourceUrl": "https://lucumr.pocoo.org"
     },
     {
       "title": "datasette-charts 0.4a0",
@@ -330,13 +386,6 @@
       "sourceUrl": "https://ishadeed.com"
     },
     {
-      "title": "Quoting Scott Aaronson",
-      "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
-      "date": "2026-11-25T23:26:32.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
       "title": "1Password’s Backend Systems Were Compromised, Revealing Only Customer Account Metadata",
       "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
       "date": "2026-11-25T22:52:37.000Z",
@@ -356,13 +405,6 @@
       "date": "2026-11-25T21:43:00.000Z",
       "source": "Jeff Geerling",
       "sourceUrl": "https://www.jeffgeerling.com"
-    },
-    {
-      "title": "datasette-charts 0.3a0",
-      "url": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
-      "date": "2026-11-25T18:16:50.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
     },
     {
       "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
@@ -398,27 +440,6 @@
       "date": "2026-11-25T00:00:00.000Z",
       "source": "Armin Ronacher's Thoughts and Writings",
       "sourceUrl": "https://lucumr.pocoo.org"
-    },
-    {
-      "title": "Engadget Scoop Claims iPhone 18e Will Have a Camera Plateau",
-      "url": "https://www.engadget.com/2325828/new-leaks-reveal-the-iphone-18e-will-have-a-redesigned-camera-plateau/",
-      "date": "2026-11-24T23:41:23.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
-    },
-    {
-      "title": "Trump Made Up to $15M on Nvidia Stock After Huang’s Return",
-      "url": "https://www.theguardian.com/technology/2026/nov/24/donald-trump-nvidia-stock-jensen-huang-stock-market",
-      "date": "2026-11-24T23:07:02.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
-    },
-    {
-      "title": "Three LLM inflection points in twelve months",
-      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-      "date": "2026-11-24T23:02:07.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
     },
     {
       "title": "The Pragmatic Engineer Essay Challenge: Category Winners (Part 1)",
@@ -1863,13 +1884,6 @@
       "sourceUrl": "https://antfu.me"
     },
     {
-      "title": "Anger, Anxiety and Agency",
-      "url": "https://lucumr.pocoo.org/2026/8/24/anger-anxiety-agency/",
-      "date": "2026-08-24T00:00:00.000Z",
-      "source": "Armin Ronacher's Thoughts and Writings",
-      "sourceUrl": "https://lucumr.pocoo.org"
-    },
-    {
       "title": "Human judgment doesn't leave the software factory. It relocates.",
       "url": "https://addyosmani.com/blog/human-judgment-doesnt-leave-the-software/",
       "date": "2026-08-21T00:00:00.000Z",
@@ -2316,20 +2330,6 @@
       "date": "2026-04-07T00:00:00.000Z",
       "source": "Mitchell Hashimoto",
       "sourceUrl": "https://mitchellh.com"
-    },
-    {
-      "title": "Spring 2026 Pebble App Contest + SDK Updates",
-      "url": "https://repebble.com/blog/spring-2026-pebble-app-contest",
-      "date": "2026-04-02T00:00:00.000Z",
-      "source": "Eric Migicovsky",
-      "sourceUrl": "https://ericmigi.com"
-    },
-    {
-      "title": "Pebble Time 2 Is In Mass Production!",
-      "url": "https://repebble.com/blog/pebble-time-2-is-in-mass-production",
-      "date": "2026-03-24T00:00:00.000Z",
-      "source": "Eric Migicovsky",
-      "sourceUrl": "https://ericmigi.com"
     }
   ]
 }
