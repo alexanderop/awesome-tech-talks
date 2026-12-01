@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T05:26:15.778Z",
+  "generatedAt": "2026-12-01T05:31:26.123Z",
   "sources": [
     {
       "name": "Alexander Opalic",
@@ -179,7 +179,8 @@
       "name": "Kent Beck",
       "url": "https://tidyfirst.substack.com",
       "feed": "https://tidyfirst.substack.com/feed",
-      "ok": true
+      "ok": false,
+      "error": "HTTP 403"
     },
     {
       "name": "Hillel Wayne",
@@ -231,6 +232,41 @@
     }
   ],
   "items": [
+    {
+      "title": "The Talk Show: ‘Lick Fewer Things’",
+      "url": "https://daringfireball.net/thetalkshow/2026/11/30/ep-458",
+      "date": "2026-12-01T03:30:38.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "[Sponsor] WorkOS: Internal Apps, Protected From Day One",
+      "url": "http://www.workos.com/atlas?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026",
+      "date": "2026-12-01T01:46:56.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "A Closer Look at Claude’s Mac ‘Apps’",
+      "url": "https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/",
+      "date": "2026-11-30T22:29:19.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "Week Progress",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "date": "2026-11-30T19:57:27.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "This Week in Effect - 146",
+      "url": "https://effect.website/blog/this-week-in-effect/146/",
+      "date": "2026-11-30T00:00:00.000Z",
+      "source": "Effect blog",
+      "sourceUrl": "https://effect.website/blog"
+    },
     {
       "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
       "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
@@ -365,13 +401,6 @@
       "sourceUrl": "https://simonwillison.net"
     },
     {
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
-      "date": "2026-11-26T05:08:46.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
       "title": "Electrek Speculates on Trump’s Claim He ‘Protected’ Elon Musk After a ‘Very Tough Incident’ During His First Term",
       "url": "https://electrek.co/2026/11/24/trump-protected-elon-musk-first-term-tough-incident/",
       "date": "2026-11-26T00:16:54.000Z",
@@ -393,13 +422,6 @@
       "sourceUrl": "https://daringfireball.net"
     },
     {
-      "title": "‘Trump Wanted Jensen Huang Back. Now, the President Is Alone in Washington’",
-      "url": "https://www.cnbc.com/2026/11/24/trump-jensen-huang-nvidia.html",
-      "date": "2026-11-25T22:31:10.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
-    },
-    {
       "title": "Ansible Fails waiting for privilege escalation on Ubuntu 26",
       "url": "https://www.jeffgeerling.com/blog/2026/ansible-fails-become-ubuntu2604/",
       "date": "2026-11-25T21:43:00.000Z",
@@ -412,27 +434,6 @@
       "date": "2026-11-25T17:31:32.000Z",
       "source": "The Pragmatic Engineer",
       "sourceUrl": "https://newsletter.pragmaticengineer.com"
-    },
-    {
-      "title": "‘The Life of a Composer’",
-      "url": "https://composer.pablostanley.com/#1",
-      "date": "2026-11-25T17:04:06.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
-    },
-    {
-      "title": "20 Percent He Has Other Problems, Which This Margin Is Too Narrow to Contain",
-      "url": "https://www.wsj.com/politics/policy/trump-says-he-protects-brilliant-ceos-like-elon-musk-and-jensen-huang-b977cfda?st=7ctVgP",
-      "date": "2026-11-25T16:22:27.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
-    },
-    {
-      "title": "You Don’t Get Paid For What You Did, But For What You’re Going To Do",
-      "url": "https://newsletter.kentbeck.com/p/you-dont-get-paid-for-what-you-did",
-      "date": "2026-11-25T14:36:09.000Z",
-      "source": "Kent Beck",
-      "sourceUrl": "https://tidyfirst.substack.com"
     },
     {
       "title": "Abolish Lock Poisoning",
@@ -764,13 +765,6 @@
       "sourceUrl": "https://martinfowler.com"
     },
     {
-      "title": "“Toil” is Contextual",
-      "url": "https://newsletter.kentbeck.com/p/toil-is-contextual",
-      "date": "2026-11-12T14:04:00.000Z",
-      "source": "Kent Beck",
-      "sourceUrl": "https://tidyfirst.substack.com"
-    },
-    {
       "title": "The Home Repo Pattern",
       "url": "https://www.aihero.dev/the-home-repo-pattern",
       "date": "2026-11-12T11:17:27.000Z",
@@ -916,13 +910,6 @@
       "date": "2026-11-10T14:10:00.000Z",
       "source": "Martin Fowler",
       "sourceUrl": "https://martinfowler.com"
-    },
-    {
-      "title": "Thinkie: What Fact?",
-      "url": "https://newsletter.kentbeck.com/p/thinkie-what-fact",
-      "date": "2026-11-09T13:37:31.000Z",
-      "source": "Kent Beck",
-      "sourceUrl": "https://tidyfirst.substack.com"
     },
     {
       "title": "Module of the Week - Cluster, Part 5",
@@ -1121,13 +1108,6 @@
       "sourceUrl": "https://idiallo.com"
     },
     {
-      "title": "Not A Copier",
-      "url": "https://newsletter.kentbeck.com/p/not-a-copier",
-      "date": "2026-11-02T14:17:37.000Z",
-      "source": "Kent Beck",
-      "sourceUrl": "https://tidyfirst.substack.com"
-    },
-    {
       "title": "This Week in Effect - 142",
       "url": "https://effect.website/blog/this-week-in-effect/142/",
       "date": "2026-11-02T00:00:00.000Z",
@@ -1170,13 +1150,6 @@
       "sourceUrl": "https://www.jeffgeerling.com"
     },
     {
-      "title": "Trust Is the Binding Constraint",
-      "url": "https://newsletter.kentbeck.com/p/trust-is-the-binding-constraint",
-      "date": "2026-10-30T13:02:54.000Z",
-      "source": "Kent Beck",
-      "sourceUrl": "https://tidyfirst.substack.com"
-    },
-    {
       "title": "Bliki: LLM Voice",
       "url": "https://martinfowler.com/bliki/LLM-Voice.html",
       "date": "2026-10-29T14:28:00.000Z",
@@ -1196,13 +1169,6 @@
       "date": "2026-10-29T00:00:00.000Z",
       "source": "Armin Ronacher's Thoughts and Writings",
       "sourceUrl": "https://lucumr.pocoo.org"
-    },
-    {
-      "title": "We're Renaming This Newsletter (and You Get First Word)",
-      "url": "https://newsletter.kentbeck.com/p/were-renaming-this-newsletter-and",
-      "date": "2026-10-28T13:04:05.000Z",
-      "source": "Kent Beck",
-      "sourceUrl": "https://tidyfirst.substack.com"
     },
     {
       "title": "Nuxt DevTools v4",
@@ -1345,25 +1311,11 @@
       "sourceUrl": "https://www.joshwcomeau.com"
     },
     {
-      "title": "Take My Toil, Leave Me My Struggle",
-      "url": "https://newsletter.kentbeck.com/p/take-my-toil-leave-me-my-struggle",
-      "date": "2026-10-20T13:12:35.000Z",
-      "source": "Kent Beck",
-      "sourceUrl": "https://tidyfirst.substack.com"
-    },
-    {
       "title": "Dead Code Shouldn't Exist",
       "url": "https://tkdodo.eu/blog/dead-code-shouldnt-exist",
       "date": "2026-10-20T00:00:00.000Z",
       "source": "TkDodo",
       "sourceUrl": "https://tkdodo.eu/blog"
-    },
-    {
-      "title": "Effect 4.1 (Release)",
-      "url": "https://effect.website/blog/releases/effect/41/",
-      "date": "2026-10-20T00:00:00.000Z",
-      "source": "Effect blog",
-      "sourceUrl": "https://effect.website/blog"
     },
     {
       "title": "Blocking Identity Resolution Infrastructure",
@@ -1457,13 +1409,6 @@
       "sourceUrl": "https://krebsonsecurity.com"
     },
     {
-      "title": "Decompose Run-On Tests",
-      "url": "https://newsletter.kentbeck.com/p/decompose-run-on-tests",
-      "date": "2026-10-13T13:31:10.000Z",
-      "source": "Kent Beck",
-      "sourceUrl": "https://tidyfirst.substack.com"
-    },
-    {
       "title": "Introducing css-typed-om, a complete and WPT-tested polyfill for CSS Typed OM",
       "url": "https://www.bram.us/2026/10/13/introducing-css-typed-om-a-complete-and-wpt-tested-polyfill-for-css-typed-om/",
       "date": "2026-10-13T08:51:47.000Z",
@@ -1499,13 +1444,6 @@
       "sourceUrl": "https://www.jeffgeerling.com"
     },
     {
-      "title": "Thinkie: Fix Time, Flex Scope",
-      "url": "https://newsletter.kentbeck.com/p/thinkie-fix-time-flex-scope",
-      "date": "2026-10-09T13:44:50.000Z",
-      "source": "Kent Beck",
-      "sourceUrl": "https://tidyfirst.substack.com"
-    },
-    {
       "title": "if your team is too busy doing their 'normal job' to experiment with AI, you're preparing them to be replaced",
       "url": "https://ghuntley.com/replaced/",
       "date": "2026-10-09T09:07:26.000Z",
@@ -1539,13 +1477,6 @@
       "date": "2026-10-07T19:07:00.000Z",
       "source": "Bramus",
       "sourceUrl": "https://www.bram.us"
-    },
-    {
-      "title": "Tools Aren’t Here to Make Us Feel Good",
-      "url": "https://newsletter.kentbeck.com/p/tools-arent-here-to-make-us-feel",
-      "date": "2026-10-07T18:58:24.000Z",
-      "source": "Kent Beck",
-      "sourceUrl": "https://tidyfirst.substack.com"
     },
     {
       "title": "Longer essays, timeless content",
@@ -2330,6 +2261,76 @@
       "date": "2026-04-07T00:00:00.000Z",
       "source": "Mitchell Hashimoto",
       "sourceUrl": "https://mitchellh.com"
+    },
+    {
+      "title": "Spring 2026 Pebble App Contest + SDK Updates",
+      "url": "https://repebble.com/blog/spring-2026-pebble-app-contest",
+      "date": "2026-04-02T00:00:00.000Z",
+      "source": "Eric Migicovsky",
+      "sourceUrl": "https://ericmigi.com"
+    },
+    {
+      "title": "Pebble Time 2 Is In Mass Production!",
+      "url": "https://repebble.com/blog/pebble-time-2-is-in-mass-production",
+      "date": "2026-03-24T00:00:00.000Z",
+      "source": "Eric Migicovsky",
+      "sourceUrl": "https://ericmigi.com"
+    },
+    {
+      "title": "Announcing TypeScript 6.0",
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-6-0/",
+      "date": "2026-03-23T16:34:10.000Z",
+      "source": "TypeScript blog",
+      "sourceUrl": "https://devblogs.microsoft.com/typescript/"
+    },
+    {
+      "title": "Sneaky Header Blocker Trick",
+      "url": "https://www.joshwcomeau.com/css/header-blockers/",
+      "date": "2026-03-23T12:00:00.000Z",
+      "source": "Josh W. Comeau",
+      "sourceUrl": "https://www.joshwcomeau.com"
+    },
+    {
+      "title": "Test IDs are an a11y smell",
+      "url": "https://tkdodo.eu/blog/test-ids-are-an-a11y-smell",
+      "date": "2026-03-23T00:00:00.000Z",
+      "source": "TkDodo",
+      "sourceUrl": "https://tkdodo.eu/blog"
+    },
+    {
+      "title": "Implementing Hybrid Semantic + Lexical Search",
+      "url": "https://kentcdodds.com/blog/implementing-hybrid-semantic-lexical-search",
+      "date": "2026-03-16T00:00:00.000Z",
+      "source": "Kent C. Dodds",
+      "sourceUrl": "https://kentcdodds.com/blog"
+    },
+    {
+      "title": "Nuxt 4.4",
+      "url": "https://nuxt.com/blog/v4-4",
+      "date": "2026-03-12T00:00:00.000Z",
+      "source": "Nuxt blog",
+      "sourceUrl": "https://nuxt.com/blog"
+    },
+    {
+      "title": "Simplifying Containers with Cloudflare Sandboxes",
+      "url": "https://kentcdodds.com/blog/simplifying-containers-with-cloudflare-sandboxes",
+      "date": "2026-03-11T00:00:00.000Z",
+      "source": "Kent C. Dodds",
+      "sourceUrl": "https://kentcdodds.com/blog"
+    },
+    {
+      "title": "Examples for the tcpdump and dig man pages",
+      "url": "https://jvns.ca/blog/2026/03/10/examples-for-the-tcpdump-and-dig-man-pages/",
+      "date": "2026-03-10T00:00:00.000Z",
+      "source": "Julia Evans",
+      "sourceUrl": "https://jvns.ca"
+    },
+    {
+      "title": "Migrating to Workspaces and Nx",
+      "url": "https://kentcdodds.com/blog/migrating-to-workspaces-and-nx",
+      "date": "2026-03-10T00:00:00.000Z",
+      "source": "Kent C. Dodds",
+      "sourceUrl": "https://kentcdodds.com/blog"
     }
   ]
 }
