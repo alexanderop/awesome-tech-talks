@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T05:31:26.123Z",
+  "generatedAt": "2026-12-02T05:30:30.514Z",
   "sources": [
     {
       "name": "Alexander Opalic",
@@ -233,6 +233,83 @@
   ],
   "items": [
     {
+      "title": "Michael Caine Dies at 93",
+      "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html?unlocked_article_code=1.UlE.m8Ww.5zzFQOu4zsMl",
+      "date": "2026-12-01T23:59:38.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "date": "2026-12-01T23:59:01.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "Warren Buffett Dies at 96",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html?taid=6b0f5221c5a9b0000128f166",
+      "date": "2026-12-01T23:29:50.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "datasette 1.0a46",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "date": "2026-12-01T23:08:10.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "ty 1.0",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "date": "2026-12-01T21:53:09.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "AT Protocol: The Spaces Public Beta is Now Live",
+      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "date": "2026-12-01T20:48:54.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "Crooked FIFA May Scrap the Absurd Peace Prize It Gave to Crooked Trump",
+      "url": "https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html?unlocked_article_code=1.UlE.j7uV.aiwHvpLuHlgo",
+      "date": "2026-12-01T20:44:46.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "Can Apple TV 4K + 4 HomePods Replace a Real Soundbar?",
+      "url": "https://www.youtube.com/watch?v=2TFjTjwoOdc",
+      "date": "2026-12-01T16:41:38.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "Inside Ramp's AI Transformation",
+      "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+      "date": "2026-12-01T16:17:11.000Z",
+      "source": "The Pragmatic Engineer",
+      "sourceUrl": "https://newsletter.pragmaticengineer.com"
+    },
+    {
+      "title": "Quoting Josh Dunsterville",
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "date": "2026-12-01T16:10:18.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "Creating Beveled Corners with “corner-shape”",
+      "url": "https://www.joshwcomeau.com/css/bevel-corners/",
+      "date": "2026-12-01T11:00:00.000Z",
+      "source": "Josh W. Comeau",
+      "sourceUrl": "https://www.joshwcomeau.com"
+    },
+    {
       "title": "The Talk Show: ‘Lick Fewer Things’",
       "url": "https://daringfireball.net/thetalkshow/2026/11/30/ep-458",
       "date": "2026-12-01T03:30:38.000Z",
@@ -245,6 +322,27 @@
       "date": "2026-12-01T01:46:56.000Z",
       "source": "Daring Fireball",
       "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "datasette 1.0a45",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette/",
+      "date": "2026-12-01T00:04:32.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "You have to be disagreeable to use AI well",
+      "url": "https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/",
+      "date": "2026-12-01T00:00:00.000Z",
+      "source": "Sean Goedecke",
+      "sourceUrl": "https://www.seangoedecke.com"
+    },
+    {
+      "title": "Tales from the Void: November 2026 Recap",
+      "url": "https://voidzero.dev/posts/whats-new-nov-2026",
+      "date": "2026-12-01T00:00:00.000Z",
+      "source": "VoidZero",
+      "sourceUrl": "https://voidzero.dev/posts"
     },
     {
       "title": "A Closer Look at Claude’s Mac ‘Apps’",
@@ -268,7 +366,7 @@
       "sourceUrl": "https://effect.website/blog"
     },
     {
-      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
       "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
       "date": "2026-11-29T23:58:09.000Z",
       "source": "Simon Willison",
@@ -317,20 +415,6 @@
       "sourceUrl": "https://simonwillison.net"
     },
     {
-      "title": "datasette-charts-pie 0.1a0",
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
-      "date": "2026-11-28T06:28:23.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
-      "title": "datasette-charts 0.5a0",
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
-      "date": "2026-11-28T02:50:55.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
       "title": "Bob’s Company",
       "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
       "date": "2026-11-28T00:00:00.000Z",
@@ -338,23 +422,9 @@
       "sourceUrl": "https://lucumr.pocoo.org"
     },
     {
-      "title": "datasette-charts 0.4a0",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-      "date": "2026-11-27T23:57:17.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
       "title": "OpenAI Countersues Apple for Stealing Trade Secrets",
       "url": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1",
       "date": "2026-11-27T23:50:13.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
-    },
-    {
-      "title": "Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTc4ODgyMywiZXhwIjoxNzk2MzkzNjIzLCJhcnRpY2xlSWQiOiJUUDFVMFJUOU5KTFMwMCIsImJjb25uZWN0SWQiOiI3QTcxRTEyQjY2RTM0RkI3ODlCQTA5NEZBQzVGMkE0OSJ9.tcyYBUyKr7A_4Qyf4S69z95uT1ZiyuOyOOZi73bhQ7Q&amp;leadSource=article-gifting",
-      "date": "2026-11-27T23:41:26.000Z",
       "source": "Daring Fireball",
       "sourceUrl": "https://daringfireball.net"
     },
@@ -366,13 +436,6 @@
       "sourceUrl": "https://www.jeffgeerling.com"
     },
     {
-      "title": "datasette-mcp 0.4",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-      "date": "2026-11-27T00:26:17.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
       "title": "Who gets to decide if something is written by AI?",
       "url": "https://seangoedecke.com/who-gets-to-decide-if-something-is-written-by-ai/",
       "date": "2026-11-27T00:00:00.000Z",
@@ -380,32 +443,11 @@
       "sourceUrl": "https://www.seangoedecke.com"
     },
     {
-      "title": "★ Obvious Affordances Are Due for a Comeback",
-      "url": "https://daringfireball.net/2026/11/obvious_affordances_are_due_for_a_comeback",
-      "date": "2026-11-26T15:11:46.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
-    },
-    {
-      "title": "Quoting Jack Despain Zhou",
-      "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-      "date": "2026-11-26T15:09:31.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
-      "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-      "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
-      "date": "2026-11-26T06:08:25.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
-      "title": "Electrek Speculates on Trump’s Claim He ‘Protected’ Elon Musk After a ‘Very Tough Incident’ During His First Term",
-      "url": "https://electrek.co/2026/11/24/trump-protected-elon-musk-first-term-tough-incident/",
-      "date": "2026-11-26T00:16:54.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
+      "title": "Effect UI: Bringing Effect to the Frontend",
+      "url": "https://effect.website/blog/effect-ui/",
+      "date": "2026-11-27T00:00:00.000Z",
+      "source": "Effect blog",
+      "sourceUrl": "https://effect.website/blog"
     },
     {
       "title": "The web is losing its personality",
@@ -415,11 +457,11 @@
       "sourceUrl": "https://ishadeed.com"
     },
     {
-      "title": "1Password’s Backend Systems Were Compromised, Revealing Only Customer Account Metadata",
-      "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
-      "date": "2026-11-25T22:52:37.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
+      "title": "Effect 4.2 (Release)",
+      "url": "https://effect.website/blog/releases/effect/42/",
+      "date": "2026-11-26T00:00:00.000Z",
+      "source": "Effect blog",
+      "sourceUrl": "https://effect.website/blog"
     },
     {
       "title": "Ansible Fails waiting for privilege escalation on Ubuntu 26",
@@ -968,13 +1010,6 @@
       "sourceUrl": "https://nerdy.dev"
     },
     {
-      "title": "Working with designers",
-      "url": "https://seangoedecke.com/working-with-designers/",
-      "date": "2026-11-07T00:00:00.000Z",
-      "source": "Sean Goedecke",
-      "sourceUrl": "https://www.seangoedecke.com"
-    },
-    {
       "title": "The Pragmatic Summit 2027",
       "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-summit-2027",
       "date": "2026-11-06T19:39:15.000Z",
@@ -1015,13 +1050,6 @@
       "date": "2026-11-05T16:30:00.000Z",
       "source": "Adam Argyle",
       "sourceUrl": "https://nerdy.dev"
-    },
-    {
-      "title": "Scaling Slack and GitHub with Maude Lemaire",
-      "url": "https://newsletter.pragmaticengineer.com/p/scaling-slack-and-github-with-maude",
-      "date": "2026-11-05T15:58:00.000Z",
-      "source": "The Pragmatic Engineer",
-      "sourceUrl": "https://newsletter.pragmaticengineer.com"
     },
     {
       "title": "The Data Product Platform Navigator",
@@ -1106,13 +1134,6 @@
       "date": "2026-11-03T00:00:00.000Z",
       "source": "Ibrahim Diallo",
       "sourceUrl": "https://idiallo.com"
-    },
-    {
-      "title": "This Week in Effect - 142",
-      "url": "https://effect.website/blog/this-week-in-effect/142/",
-      "date": "2026-11-02T00:00:00.000Z",
-      "source": "Effect blog",
-      "sourceUrl": "https://effect.website/blog"
     },
     {
       "title": "How I Use Grok Bot: 36 AI Agents in 9 Days",
@@ -1232,13 +1253,6 @@
       "date": "2026-10-23T13:00:00.000Z",
       "source": "Jeff Geerling",
       "sourceUrl": "https://www.jeffgeerling.com"
-    },
-    {
-      "title": "This Week in Effect - 141",
-      "url": "https://effect.website/blog/this-week-in-effect/141/",
-      "date": "2026-10-23T00:00:00.000Z",
-      "source": "Effect blog",
-      "sourceUrl": "https://effect.website/blog"
     },
     {
       "title": "Release Notes for Safari Technology Preview 255",
@@ -2158,13 +2172,6 @@
       "sourceUrl": "https://antirez.com"
     },
     {
-      "title": "Announcing Rolldown 1.0",
-      "url": "https://voidzero.dev/posts/announcing-rolldown-1-0",
-      "date": "2026-05-07T00:00:00.000Z",
-      "source": "VoidZero",
-      "sourceUrl": "https://voidzero.dev/posts"
-    },
-    {
       "title": "Redis array type: short story of a long development",
       "url": "http://antirez.com/news/164",
       "date": "2026-05-04T14:21:45.000Z",
@@ -2324,13 +2331,6 @@
       "date": "2026-03-10T00:00:00.000Z",
       "source": "Julia Evans",
       "sourceUrl": "https://jvns.ca"
-    },
-    {
-      "title": "Migrating to Workspaces and Nx",
-      "url": "https://kentcdodds.com/blog/migrating-to-workspaces-and-nx",
-      "date": "2026-03-10T00:00:00.000Z",
-      "source": "Kent C. Dodds",
-      "sourceUrl": "https://kentcdodds.com/blog"
     }
   ]
 }
