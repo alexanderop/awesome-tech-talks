@@ -1,12 +1,11 @@
 {
-  "generatedAt": "2026-12-03T05:31:25.114Z",
+  "generatedAt": "2026-12-04T05:24:37.055Z",
   "sources": [
     {
       "name": "Alexander Opalic",
       "url": "https://alexop.dev",
       "feed": "https://alexop.dev/rss.xml",
-      "ok": false,
-      "error": "The operation was aborted due to timeout"
+      "ok": true
     },
     {
       "name": "Julia Evans",
@@ -24,8 +23,7 @@
       "name": "Sean Goedecke",
       "url": "https://www.seangoedecke.com",
       "feed": "https://www.seangoedecke.com/rss.xml",
-      "ok": false,
-      "error": "The operation was aborted due to timeout"
+      "ok": true
     },
     {
       "name": "Jeff Geerling",
@@ -235,6 +233,41 @@
   ],
   "items": [
     {
+      "title": "AI mathematics does not rely on brute force",
+      "url": "https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/",
+      "date": "2026-12-04T00:00:00.000Z",
+      "source": "Sean Goedecke",
+      "sourceUrl": "https://www.seangoedecke.com"
+    },
+    {
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "date": "2026-12-03T23:59:21.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "datasette-graphql 3.1a0",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "date": "2026-12-03T19:04:57.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+      "date": "2026-12-03T17:20:57.000Z",
+      "source": "The Pragmatic Engineer",
+      "sourceUrl": "https://newsletter.pragmaticengineer.com"
+    },
+    {
+      "title": "Joint Statement on Transition to Post-Quantum Cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "date": "2026-12-03T15:47:14.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
       "title": "Quoting Matthew Prince",
       "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
       "date": "2026-12-03T05:06:41.000Z",
@@ -382,11 +415,11 @@
       "sourceUrl": "https://daringfireball.net"
     },
     {
-      "title": "datasette 1.0a45",
-      "url": "https://simonwillison.net/2026/Dec/1/datasette/",
-      "date": "2026-12-01T00:04:32.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
+      "title": "You have to be disagreeable to use AI well",
+      "url": "https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/",
+      "date": "2026-12-01T00:00:00.000Z",
+      "source": "Sean Goedecke",
+      "sourceUrl": "https://www.seangoedecke.com"
     },
     {
       "title": "Tales from the Void: November 2026 Recap",
@@ -394,20 +427,6 @@
       "date": "2026-12-01T00:00:00.000Z",
       "source": "VoidZero",
       "sourceUrl": "https://voidzero.dev/posts"
-    },
-    {
-      "title": "A Closer Look at Claude’s Mac ‘Apps’",
-      "url": "https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/",
-      "date": "2026-11-30T22:29:19.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
-    },
-    {
-      "title": "Week Progress",
-      "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
-      "date": "2026-11-30T19:57:27.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
     },
     {
       "title": "This Week in Effect - 146",
@@ -424,6 +443,13 @@
       "sourceUrl": "https://www.joshwcomeau.com"
     },
     {
+      "title": "Just pick the smarter model",
+      "url": "https://seangoedecke.com/just-pick-the-smarter-model/",
+      "date": "2026-11-29T00:00:00.000Z",
+      "source": "Sean Goedecke",
+      "sourceUrl": "https://www.seangoedecke.com"
+    },
+    {
       "title": "Bob’s Company",
       "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
       "date": "2026-11-28T00:00:00.000Z",
@@ -436,6 +462,13 @@
       "date": "2026-11-27T05:18:00.000Z",
       "source": "Jeff Geerling",
       "sourceUrl": "https://www.jeffgeerling.com"
+    },
+    {
+      "title": "Who gets to decide if something is written by AI?",
+      "url": "https://seangoedecke.com/who-gets-to-decide-if-something-is-written-by-ai/",
+      "date": "2026-11-27T00:00:00.000Z",
+      "source": "Sean Goedecke",
+      "sourceUrl": "https://www.seangoedecke.com"
     },
     {
       "title": "Effect UI: Bringing Effect to the Frontend",
@@ -501,6 +534,20 @@
       "sourceUrl": "https://nerdy.dev"
     },
     {
+      "title": "When in doubt, flail about",
+      "url": "https://seangoedecke.com/when-in-doubt-flail-about/",
+      "date": "2026-11-23T00:00:00.000Z",
+      "source": "Sean Goedecke",
+      "sourceUrl": "https://www.seangoedecke.com"
+    },
+    {
+      "title": "Notes on OpenAI's perplexity reveal",
+      "url": "https://seangoedecke.com/notes-on-openais-perplexity-reveal/",
+      "date": "2026-11-23T00:00:00.000Z",
+      "source": "Sean Goedecke",
+      "sourceUrl": "https://www.seangoedecke.com"
+    },
+    {
       "title": "Nuxt 4.7",
       "url": "https://nuxt.com/blog/v4-7",
       "date": "2026-11-23T00:00:00.000Z",
@@ -522,6 +569,13 @@
       "sourceUrl": "https://effect.website/blog"
     },
     {
+      "title": "To code well, avoid blunders",
+      "url": "https://seangoedecke.com/to-code-well-avoid-blunders/",
+      "date": "2026-11-22T00:00:00.000Z",
+      "source": "Sean Goedecke",
+      "sourceUrl": "https://www.seangoedecke.com"
+    },
+    {
       "title": "Joy & Curiosity #107",
       "url": "https://registerspill.thorstenball.com/p/joy-and-curiosity-107",
       "date": "2026-11-21T18:15:30.000Z",
@@ -534,6 +588,13 @@
       "date": "2026-11-21T00:36:39.000Z",
       "source": "Krebs on Security",
       "sourceUrl": "https://krebsonsecurity.com"
+    },
+    {
+      "title": "Why output caching doesn't work",
+      "url": "https://seangoedecke.com/why-output-caching-doesnt-work/",
+      "date": "2026-11-21T00:00:00.000Z",
+      "source": "Sean Goedecke",
+      "sourceUrl": "https://www.seangoedecke.com"
     },
     {
       "title": "Fragments: November 20",
@@ -683,6 +744,13 @@
       "sourceUrl": "https://idiallo.com"
     },
     {
+      "title": "GraphQL Mock Factories in Vue 3: A Style Guide for Type-Safe Tests",
+      "url": "https://alexop.dev/posts/testing-graphql-fragments-vue3-type-safe-mock-factories/",
+      "date": "2026-11-16T00:00:00.000Z",
+      "source": "Alexander Opalic",
+      "sourceUrl": "https://alexop.dev"
+    },
+    {
       "title": "Module of the Week - HttpApi",
       "url": "https://effect.website/blog/module-of-the-week/http-api/",
       "date": "2026-11-16T00:00:00.000Z",
@@ -704,11 +772,32 @@
       "sourceUrl": "https://registerspill.thorstenball.com"
     },
     {
+      "title": "State Machines in Vue: A Union Type, One Function and a Tiny useReducer",
+      "url": "https://alexop.dev/posts/state-machines-in-vue-with-usereducer/",
+      "date": "2026-11-15T00:00:00.000Z",
+      "source": "Alexander Opalic",
+      "sourceUrl": "https://alexop.dev"
+    },
+    {
       "title": "Ops needs friction",
       "url": "https://www.jeffgeerling.com/blog/2026/ops-needs-friction/",
       "date": "2026-11-14T16:30:00.000Z",
       "source": "Jeff Geerling",
       "sourceUrl": "https://www.jeffgeerling.com"
+    },
+    {
+      "title": "Formal Verification for Vue Developers: No Math Required",
+      "url": "https://alexop.dev/posts/formal-verification-for-web-developers/",
+      "date": "2026-11-14T00:00:00.000Z",
+      "source": "Alexander Opalic",
+      "sourceUrl": "https://alexop.dev"
+    },
+    {
+      "title": "How to find meaning in large tech companies",
+      "url": "https://seangoedecke.com/how-to-find-meaning-in-large-tech-companies/",
+      "date": "2026-11-14T00:00:00.000Z",
+      "source": "Sean Goedecke",
+      "sourceUrl": "https://www.seangoedecke.com"
     },
     {
       "title": "Safari on Apple HomeView",
@@ -837,6 +926,13 @@
       "sourceUrl": "https://martinfowler.com"
     },
     {
+      "title": "Glue work is still harmful in the age of AI",
+      "url": "https://seangoedecke.com/glue-work-is-still-harmful-in-the-age-of-ai/",
+      "date": "2026-11-11T00:00:00.000Z",
+      "source": "Sean Goedecke",
+      "sourceUrl": "https://www.seangoedecke.com"
+    },
+    {
       "title": "Candidate Statement for the 2026 W3C TAG Election",
       "url": "https://lea.verou.me/blog/2026/tag/",
       "date": "2026-11-11T00:00:00.000Z",
@@ -856,13 +952,6 @@
       "date": "2026-11-10T18:00:00.000Z",
       "source": "Adam Argyle",
       "sourceUrl": "https://nerdy.dev"
-    },
-    {
-      "title": "Software correctness & supply chain security, with Sean Allen",
-      "url": "https://newsletter.pragmaticengineer.com/p/software-correctness",
-      "date": "2026-11-10T15:00:21.000Z",
-      "source": "The Pragmatic Engineer",
-      "sourceUrl": "https://newsletter.pragmaticengineer.com"
     },
     {
       "title": "PropFLIP",
@@ -1054,11 +1143,25 @@
       "sourceUrl": "https://idiallo.com"
     },
     {
+      "title": "How I Use Grok Bot: 36 AI Agents in 9 Days",
+      "url": "https://alexop.dev/posts/how-i-use-grok-bot/",
+      "date": "2026-11-01T11:00:00.000Z",
+      "source": "Alexander Opalic",
+      "sourceUrl": "https://alexop.dev"
+    },
+    {
       "title": "Joy & Curiosity #104",
       "url": "https://registerspill.thorstenball.com/p/joy-and-curiosity-104",
       "date": "2026-11-01T08:49:36.000Z",
       "source": "Thorsten Ball",
       "sourceUrl": "https://registerspill.thorstenball.com"
+    },
+    {
+      "title": "How I Made an AI Explainer Video in My Own Cloned Voice",
+      "url": "https://alexop.dev/posts/ai-explainer-video-with-my-cloned-voice/",
+      "date": "2026-10-31T00:00:00.000Z",
+      "source": "Alexander Opalic",
+      "sourceUrl": "https://alexop.dev"
     },
     {
       "title": "College will only cost $20 a month",
@@ -1131,6 +1234,20 @@
       "sourceUrl": "https://registerspill.thorstenball.com"
     },
     {
+      "title": "Goodbye vue-tsc? Moving a Vue Project to TypeScript 7.1 Content Mappers",
+      "url": "https://alexop.dev/posts/goodbye-vue-tsc-typescript-7-content-mappers/",
+      "date": "2026-10-24T00:00:00.000Z",
+      "source": "Alexander Opalic",
+      "sourceUrl": "https://alexop.dev"
+    },
+    {
+      "title": "Type-Safe State in Your URL: Vue Router's Param Parsers",
+      "url": "https://alexop.dev/posts/type-safe-url-state-vue-router-param-parsers/",
+      "date": "2026-10-24T00:00:00.000Z",
+      "source": "Alexander Opalic",
+      "sourceUrl": "https://alexop.dev"
+    },
+    {
       "title": "WebKit Features for Safari 27.1",
       "url": "https://webkit.org/blog/18486/webkit-features-for-safari-27-1/",
       "date": "2026-10-23T17:00:59.000Z",
@@ -1187,6 +1304,13 @@
       "sourceUrl": "https://www.jeffgeerling.com"
     },
     {
+      "title": "Learning from pstack: Build Your Own Reliable Coding Agent Stack",
+      "url": "https://alexop.dev/posts/learning-from-pstack/",
+      "date": "2026-10-21T00:00:00.000Z",
+      "source": "Alexander Opalic",
+      "sourceUrl": "https://alexop.dev"
+    },
+    {
       "title": "Announcing TypeScript 7.1 Beta",
       "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-beta/",
       "date": "2026-10-20T17:53:06.000Z",
@@ -1229,6 +1353,13 @@
       "sourceUrl": "https://krebsonsecurity.com"
     },
     {
+      "title": "I think software teams will shrink to 2-4 people plus agents",
+      "url": "https://alexop.dev/posts/software-teams-will-shrink-to-2-4-people-plus-agents/",
+      "date": "2026-10-18T00:00:00.000Z",
+      "source": "Alexander Opalic",
+      "sourceUrl": "https://alexop.dev"
+    },
+    {
       "title": "pooling OpenAI subscriptions and bypassing regional inference capacity limits",
       "url": "https://ghuntley.com/underclass/",
       "date": "2026-10-17T08:01:21.000Z",
@@ -1248,6 +1379,13 @@
       "date": "2026-10-16T09:26:33.000Z",
       "source": "Geoffrey Huntley",
       "sourceUrl": "https://ghuntley.com"
+    },
+    {
+      "title": "The death of the software developer",
+      "url": "https://alexop.dev/posts/the-death-of-the-software-developer/",
+      "date": "2026-10-15T00:00:00.000Z",
+      "source": "Alexander Opalic",
+      "sourceUrl": "https://alexop.dev"
     },
     {
       "title": "Fit height to background pattern size with calc-size()",
@@ -2193,146 +2331,6 @@
       "date": "2026-03-10T00:00:00.000Z",
       "source": "Julia Evans",
       "sourceUrl": "https://jvns.ca"
-    },
-    {
-      "title": "Migrating to Workspaces and Nx",
-      "url": "https://kentcdodds.com/blog/migrating-to-workspaces-and-nx",
-      "date": "2026-03-10T00:00:00.000Z",
-      "source": "Kent C. Dodds",
-      "sourceUrl": "https://kentcdodds.com/blog"
-    },
-    {
-      "title": "Offloading FFmpeg with Cloudflare",
-      "url": "https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare",
-      "date": "2026-03-09T00:00:00.000Z",
-      "source": "Kent C. Dodds",
-      "sourceUrl": "https://kentcdodds.com/blog"
-    },
-    {
-      "title": "Announcing TypeScript 6.0 RC",
-      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-6-0-rc/",
-      "date": "2026-03-06T19:13:14.000Z",
-      "source": "TypeScript blog",
-      "sourceUrl": "https://devblogs.microsoft.com/typescript/"
-    },
-    {
-      "title": "The virtuous circle",
-      "url": "https://roe.dev/blog/virtuous-circle",
-      "date": "2026-03-03T00:00:00.000Z",
-      "source": "Daniel Roe",
-      "sourceUrl": "https://roe.dev"
-    },
-    {
-      "title": "External import maps, today!",
-      "url": "https://lea.verou.me/blog/2026/external-import-maps-today/",
-      "date": "2026-03-02T00:00:00.000Z",
-      "source": "Lea Verou",
-      "sourceUrl": "https://lea.verou.me"
-    },
-    {
-      "title": "The React Foundation: A New Home for React Hosted by the Linux Foundation",
-      "url": "https://react.dev/blog/2026/02/24/the-react-foundation",
-      "date": "2026-02-24T00:00:00.000Z",
-      "source": "React blog",
-      "sourceUrl": "https://react.dev/blog"
-    },
-    {
-      "title": "Building Semantic Search on my Content",
-      "url": "https://kentcdodds.com/blog/building-semantic-search-on-my-content",
-      "date": "2026-02-24T00:00:00.000Z",
-      "source": "Kent C. Dodds",
-      "sourceUrl": "https://kentcdodds.com/blog"
-    },
-    {
-      "title": "Helping YOU ask ME questions with AI",
-      "url": "https://kentcdodds.com/blog/helping-you-ask-me-questions-with-ai",
-      "date": "2026-02-24T00:00:00.000Z",
-      "source": "Kent C. Dodds",
-      "sourceUrl": "https://kentcdodds.com/blog"
-    },
-    {
-      "title": "Sprites on the Web",
-      "url": "https://www.joshwcomeau.com/animation/sprites/",
-      "date": "2026-02-23T11:00:00.000Z",
-      "source": "Josh W. Comeau",
-      "sourceUrl": "https://www.joshwcomeau.com"
-    },
-    {
-      "title": "Creating Query Abstractions",
-      "url": "https://tkdodo.eu/blog/creating-query-abstractions",
-      "date": "2026-02-23T00:00:00.000Z",
-      "source": "TkDodo",
-      "sourceUrl": "https://tkdodo.eu/blog"
-    },
-    {
-      "title": "CloudPebble Returns! Plus New Pure JavaScript and Round 2 SDK",
-      "url": "https://repebble.com/blog/cloudpebble-returns-plus-pure-javascript-and-round-2-sdk",
-      "date": "2026-02-20T00:00:00.000Z",
-      "source": "Eric Migicovsky",
-      "sourceUrl": "https://ericmigi.com"
-    },
-    {
-      "title": "How I used Cursor to Migrate Frameworks",
-      "url": "https://kentcdodds.com/blog/how-i-used-cursor-to-migrate-frameworks",
-      "date": "2026-02-20T00:00:00.000Z",
-      "source": "Kent C. Dodds",
-      "sourceUrl": "https://kentcdodds.com/blog"
-    },
-    {
-      "title": "Notes on clarifying man pages",
-      "url": "https://jvns.ca/blog/2026/02/18/man-pages/",
-      "date": "2026-02-18T00:00:00.000Z",
-      "source": "Julia Evans",
-      "sourceUrl": "https://jvns.ca"
-    },
-    {
-      "title": "February Pebble Production and Software Updates",
-      "url": "https://repebble.com/blog/february-pebble-production-and-software-updates",
-      "date": "2026-02-18T00:00:00.000Z",
-      "source": "Eric Migicovsky",
-      "sourceUrl": "https://ericmigi.com"
-    },
-    {
-      "title": "Announcing TypeScript 6.0 Beta",
-      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-6-0-beta/",
-      "date": "2026-02-11T18:50:26.000Z",
-      "source": "TypeScript blog",
-      "sourceUrl": "https://devblogs.microsoft.com/typescript/"
-    },
-    {
-      "title": "My AI Adoption Journey",
-      "url": "https://mitchellh.com/writing/my-ai-adoption-journey",
-      "date": "2026-02-05T00:00:00.000Z",
-      "source": "Mitchell Hashimoto",
-      "sourceUrl": "https://mitchellh.com"
-    },
-    {
-      "title": "Some notes on starting to use Django",
-      "url": "https://jvns.ca/blog/2026/01/27/some-notes-on-starting-to-use-django/",
-      "date": "2026-01-27T00:00:00.000Z",
-      "source": "Julia Evans",
-      "sourceUrl": "https://jvns.ca"
-    },
-    {
-      "title": "Nuxt 4.3",
-      "url": "https://nuxt.com/blog/v4-3",
-      "date": "2026-01-22T00:00:00.000Z",
-      "source": "Nuxt blog",
-      "sourceUrl": "https://nuxt.com/blog"
-    },
-    {
-      "title": "Don't Trip[wire] Yourself: Testing Error Recovery in Zig",
-      "url": "https://mitchellh.com/writing/tripwire",
-      "date": "2026-01-21T00:00:00.000Z",
-      "source": "Mitchell Hashimoto",
-      "sourceUrl": "https://mitchellh.com"
-    },
-    {
-      "title": "A Social Filesystem",
-      "url": "https://overreacted.io/a-social-filesystem/",
-      "date": "2026-01-18T00:00:00.000Z",
-      "source": "Dan Abramov",
-      "sourceUrl": "https://overreacted.io"
     }
   ]
 }
