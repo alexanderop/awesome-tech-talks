@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:24:37.055Z",
+  "generatedAt": "2026-12-05T05:23:35.988Z",
   "sources": [
     {
       "name": "Alexander Opalic",
@@ -233,6 +233,41 @@
   ],
   "items": [
     {
+      "title": "Jensen Huang’s Week Before Congress Went Terribly",
+      "url": "https://x.com/Acyn/status/2128521225047790006",
+      "date": "2026-12-05T00:45:56.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "date": "2026-12-04T23:54:46.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "date": "2026-12-04T23:34:10.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "date": "2026-12-04T18:48:52.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "Announcing TypeScript 7.1 RC",
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+      "date": "2026-12-04T18:47:44.000Z",
+      "source": "TypeScript blog",
+      "sourceUrl": "https://devblogs.microsoft.com/typescript/"
+    },
+    {
       "title": "AI mathematics does not rely on brute force",
       "url": "https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/",
       "date": "2026-12-04T00:00:00.000Z",
@@ -352,20 +387,6 @@
       "sourceUrl": "https://simonwillison.net"
     },
     {
-      "title": "ty 1.0",
-      "url": "https://simonwillison.net/2026/Dec/1/ty/",
-      "date": "2026-12-01T21:53:09.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
-      "title": "AT Protocol: The Spaces Public Beta is Now Live",
-      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
-      "date": "2026-12-01T20:48:54.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
       "title": "Crooked FIFA May Scrap the Absurd Peace Prize It Gave to Crooked Trump",
       "url": "https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html?unlocked_article_code=1.UlE.j7uV.aiwHvpLuHlgo",
       "date": "2026-12-01T20:44:46.000Z",
@@ -387,13 +408,6 @@
       "sourceUrl": "https://newsletter.pragmaticengineer.com"
     },
     {
-      "title": "Quoting Josh Dunsterville",
-      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
-      "date": "2026-12-01T16:10:18.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
       "title": "Creating Beveled Corners with “corner-shape”",
       "url": "https://www.joshwcomeau.com/css/bevel-corners/",
       "date": "2026-12-01T11:00:00.000Z",
@@ -404,13 +418,6 @@
       "title": "The Talk Show: ‘Lick Fewer Things’",
       "url": "https://daringfireball.net/thetalkshow/2026/11/30/ep-458",
       "date": "2026-12-01T03:30:38.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
-    },
-    {
-      "title": "[Sponsor] WorkOS: Internal Apps, Protected From Day One",
-      "url": "http://www.workos.com/atlas?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026",
-      "date": "2026-12-01T01:46:56.000Z",
       "source": "Daring Fireball",
       "sourceUrl": "https://daringfireball.net"
     },
@@ -2324,13 +2331,6 @@
       "date": "2026-03-11T00:00:00.000Z",
       "source": "Kent C. Dodds",
       "sourceUrl": "https://kentcdodds.com/blog"
-    },
-    {
-      "title": "Examples for the tcpdump and dig man pages",
-      "url": "https://jvns.ca/blog/2026/03/10/examples-for-the-tcpdump-and-dig-man-pages/",
-      "date": "2026-03-10T00:00:00.000Z",
-      "source": "Julia Evans",
-      "sourceUrl": "https://jvns.ca"
     }
   ]
 }
