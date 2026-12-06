@@ -1,11 +1,12 @@
 {
-  "generatedAt": "2026-12-05T05:23:35.988Z",
+  "generatedAt": "2026-12-06T05:23:11.745Z",
   "sources": [
     {
       "name": "Alexander Opalic",
       "url": "https://alexop.dev",
       "feed": "https://alexop.dev/rss.xml",
-      "ok": true
+      "ok": false,
+      "error": "The operation was aborted due to timeout"
     },
     {
       "name": "Julia Evans",
@@ -65,7 +66,8 @@
       "name": "Maurycy Z.",
       "url": "https://maurycyz.com",
       "feed": "https://maurycyz.com/index.xml",
-      "ok": true
+      "ok": false,
+      "error": "fetch failed"
     },
     {
       "name": "Josh W. Comeau",
@@ -233,6 +235,48 @@
   ],
   "items": [
     {
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "date": "2026-12-05T23:57:34.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "date": "2026-12-05T23:12:52.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement",
+      "url": "https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/",
+      "date": "2026-12-05T18:20:23.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "date": "2026-12-05T18:13:53.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "Fragments: December 5",
+      "url": "https://martinfowler.com/fragments/2026-12-05.html",
+      "date": "2026-12-05T14:40:00.000Z",
+      "source": "Martin Fowler",
+      "sourceUrl": "https://martinfowler.com"
+    },
+    {
+      "title": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "date": "2026-12-05T06:14:18.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
       "title": "Jensen Huang’s Week Before Congress Went Terribly",
       "url": "https://x.com/Acyn/status/2128521225047790006",
       "date": "2026-12-05T00:45:56.000Z",
@@ -317,25 +361,11 @@
       "sourceUrl": "https://daringfireball.net"
     },
     {
-      "title": "Datasette Charts: Datasette Advent Day 2",
-      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
-      "date": "2026-12-02T23:59:03.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
       "title": "Top Five Takeaways From Jensen Huang’s Transcribed Interview With the House Foreign Affairs Committee",
       "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
       "date": "2026-12-02T23:05:41.000Z",
       "source": "Daring Fireball",
       "sourceUrl": "https://daringfireball.net"
-    },
-    {
-      "title": "datasette 1.0a47",
-      "url": "https://simonwillison.net/2026/Dec/2/datasette/",
-      "date": "2026-12-02T20:09:05.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
     },
     {
       "title": "How Ramp builds with AI",
@@ -366,25 +396,11 @@
       "sourceUrl": "https://daringfireball.net"
     },
     {
-      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
-      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
-      "date": "2026-12-01T23:59:01.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
       "title": "Warren Buffett Dies at 96",
       "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html?taid=6b0f5221c5a9b0000128f166",
       "date": "2026-12-01T23:29:50.000Z",
       "source": "Daring Fireball",
       "sourceUrl": "https://daringfireball.net"
-    },
-    {
-      "title": "datasette 1.0a46",
-      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
-      "date": "2026-12-01T23:08:10.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
     },
     {
       "title": "Crooked FIFA May Scrap the Absurd Peace Prize It Gave to Crooked Trump",
@@ -413,13 +429,6 @@
       "date": "2026-12-01T11:00:00.000Z",
       "source": "Josh W. Comeau",
       "sourceUrl": "https://www.joshwcomeau.com"
-    },
-    {
-      "title": "The Talk Show: ‘Lick Fewer Things’",
-      "url": "https://daringfireball.net/thetalkshow/2026/11/30/ep-458",
-      "date": "2026-12-01T03:30:38.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
     },
     {
       "title": "You have to be disagreeable to use AI well",
@@ -751,13 +760,6 @@
       "sourceUrl": "https://idiallo.com"
     },
     {
-      "title": "GraphQL Mock Factories in Vue 3: A Style Guide for Type-Safe Tests",
-      "url": "https://alexop.dev/posts/testing-graphql-fragments-vue3-type-safe-mock-factories/",
-      "date": "2026-11-16T00:00:00.000Z",
-      "source": "Alexander Opalic",
-      "sourceUrl": "https://alexop.dev"
-    },
-    {
       "title": "Module of the Week - HttpApi",
       "url": "https://effect.website/blog/module-of-the-week/http-api/",
       "date": "2026-11-16T00:00:00.000Z",
@@ -779,25 +781,11 @@
       "sourceUrl": "https://registerspill.thorstenball.com"
     },
     {
-      "title": "State Machines in Vue: A Union Type, One Function and a Tiny useReducer",
-      "url": "https://alexop.dev/posts/state-machines-in-vue-with-usereducer/",
-      "date": "2026-11-15T00:00:00.000Z",
-      "source": "Alexander Opalic",
-      "sourceUrl": "https://alexop.dev"
-    },
-    {
       "title": "Ops needs friction",
       "url": "https://www.jeffgeerling.com/blog/2026/ops-needs-friction/",
       "date": "2026-11-14T16:30:00.000Z",
       "source": "Jeff Geerling",
       "sourceUrl": "https://www.jeffgeerling.com"
-    },
-    {
-      "title": "Formal Verification for Vue Developers: No Math Required",
-      "url": "https://alexop.dev/posts/formal-verification-for-web-developers/",
-      "date": "2026-11-14T00:00:00.000Z",
-      "source": "Alexander Opalic",
-      "sourceUrl": "https://alexop.dev"
     },
     {
       "title": "How to find meaning in large tech companies",
@@ -1017,13 +1005,6 @@
       "sourceUrl": "https://registerspill.thorstenball.com"
     },
     {
-      "title": "Horrible public key tricks:",
-      "url": "https://maurycyz.com/projects/badcert/",
-      "date": "2026-11-08T00:00:00.000Z",
-      "source": "Maurycy Z.",
-      "sourceUrl": "https://maurycyz.com"
-    },
-    {
       "title": "WWW Ep258 The Future Called Its Using CSS2",
       "url": "https://nerdy.dev/www-ep258-the-future-called-its-using-css2?utm_source=rss",
       "date": "2026-11-07T18:00:00.000Z",
@@ -1036,13 +1017,6 @@
       "date": "2026-11-06T08:00:00.000Z",
       "source": "Ibrahim Diallo",
       "sourceUrl": "https://idiallo.com"
-    },
-    {
-      "title": "A bit about email",
-      "url": "https://maurycyz.com/misc/email/",
-      "date": "2026-11-06T00:00:00.000Z",
-      "source": "Maurycy Z.",
-      "sourceUrl": "https://maurycyz.com"
     },
     {
       "title": "Libghostty 1.0",
@@ -1150,25 +1124,11 @@
       "sourceUrl": "https://idiallo.com"
     },
     {
-      "title": "How I Use Grok Bot: 36 AI Agents in 9 Days",
-      "url": "https://alexop.dev/posts/how-i-use-grok-bot/",
-      "date": "2026-11-01T11:00:00.000Z",
-      "source": "Alexander Opalic",
-      "sourceUrl": "https://alexop.dev"
-    },
-    {
       "title": "Joy & Curiosity #104",
       "url": "https://registerspill.thorstenball.com/p/joy-and-curiosity-104",
       "date": "2026-11-01T08:49:36.000Z",
       "source": "Thorsten Ball",
       "sourceUrl": "https://registerspill.thorstenball.com"
-    },
-    {
-      "title": "How I Made an AI Explainer Video in My Own Cloned Voice",
-      "url": "https://alexop.dev/posts/ai-explainer-video-with-my-cloned-voice/",
-      "date": "2026-10-31T00:00:00.000Z",
-      "source": "Alexander Opalic",
-      "sourceUrl": "https://alexop.dev"
     },
     {
       "title": "College will only cost $20 a month",
@@ -1188,13 +1148,6 @@
       "title": "Bliki: LLM Voice",
       "url": "https://martinfowler.com/bliki/LLM-Voice.html",
       "date": "2026-10-29T14:28:00.000Z",
-      "source": "Martin Fowler",
-      "sourceUrl": "https://martinfowler.com"
-    },
-    {
-      "title": "Why are good developers so wary of agentic development?",
-      "url": "https://martinfowler.com/rachels-ramblings/good-devs-wary.html",
-      "date": "2026-10-29T13:50:00.000Z",
       "source": "Martin Fowler",
       "sourceUrl": "https://martinfowler.com"
     },
@@ -1227,32 +1180,11 @@
       "sourceUrl": "https://webkit.org/blog/"
     },
     {
-      "title": "Some thoughts on hosting email",
-      "url": "https://maurycyz.com/misc/email_thoughts/",
-      "date": "2026-10-26T00:00:00.000Z",
-      "source": "Maurycy Z.",
-      "sourceUrl": "https://maurycyz.com"
-    },
-    {
       "title": "Joy & Curiosity #103",
       "url": "https://registerspill.thorstenball.com/p/joy-and-curiosity-103",
       "date": "2026-10-25T07:11:23.000Z",
       "source": "Thorsten Ball",
       "sourceUrl": "https://registerspill.thorstenball.com"
-    },
-    {
-      "title": "Goodbye vue-tsc? Moving a Vue Project to TypeScript 7.1 Content Mappers",
-      "url": "https://alexop.dev/posts/goodbye-vue-tsc-typescript-7-content-mappers/",
-      "date": "2026-10-24T00:00:00.000Z",
-      "source": "Alexander Opalic",
-      "sourceUrl": "https://alexop.dev"
-    },
-    {
-      "title": "Type-Safe State in Your URL: Vue Router's Param Parsers",
-      "url": "https://alexop.dev/posts/type-safe-url-state-vue-router-param-parsers/",
-      "date": "2026-10-24T00:00:00.000Z",
-      "source": "Alexander Opalic",
-      "sourceUrl": "https://alexop.dev"
     },
     {
       "title": "WebKit Features for Safari 27.1",
@@ -1311,13 +1243,6 @@
       "sourceUrl": "https://www.jeffgeerling.com"
     },
     {
-      "title": "Learning from pstack: Build Your Own Reliable Coding Agent Stack",
-      "url": "https://alexop.dev/posts/learning-from-pstack/",
-      "date": "2026-10-21T00:00:00.000Z",
-      "source": "Alexander Opalic",
-      "sourceUrl": "https://alexop.dev"
-    },
-    {
       "title": "Announcing TypeScript 7.1 Beta",
       "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-beta/",
       "date": "2026-10-20T17:53:06.000Z",
@@ -1360,13 +1285,6 @@
       "sourceUrl": "https://krebsonsecurity.com"
     },
     {
-      "title": "I think software teams will shrink to 2-4 people plus agents",
-      "url": "https://alexop.dev/posts/software-teams-will-shrink-to-2-4-people-plus-agents/",
-      "date": "2026-10-18T00:00:00.000Z",
-      "source": "Alexander Opalic",
-      "sourceUrl": "https://alexop.dev"
-    },
-    {
       "title": "pooling OpenAI subscriptions and bypassing regional inference capacity limits",
       "url": "https://ghuntley.com/underclass/",
       "date": "2026-10-17T08:01:21.000Z",
@@ -1386,13 +1304,6 @@
       "date": "2026-10-16T09:26:33.000Z",
       "source": "Geoffrey Huntley",
       "sourceUrl": "https://ghuntley.com"
-    },
-    {
-      "title": "The death of the software developer",
-      "url": "https://alexop.dev/posts/the-death-of-the-software-developer/",
-      "date": "2026-10-15T00:00:00.000Z",
-      "source": "Alexander Opalic",
-      "sourceUrl": "https://alexop.dev"
     },
     {
       "title": "Fit height to background pattern size with calc-size()",
@@ -1540,13 +1451,6 @@
       "date": "2026-10-04T05:05:04.000Z",
       "source": "Thorsten Ball",
       "sourceUrl": "https://registerspill.thorstenball.com"
-    },
-    {
-      "title": "The indicators of a quality website (somewhat silly)",
-      "url": "https://maurycyz.com/misc/quality/indicators.html",
-      "date": "2026-10-04T00:00:00.000Z",
-      "source": "Maurycy Z.",
-      "sourceUrl": "https://maurycyz.com"
     },
     {
       "title": "What TLA+ can and can't check",
@@ -1715,13 +1619,6 @@
       "date": "2026-09-12T00:00:00.000Z",
       "source": "Armin Ronacher's Thoughts and Writings",
       "sourceUrl": "https://lucumr.pocoo.org"
-    },
-    {
-      "title": "A rant about phishing: It's not the user's fault (and not DNS either)",
-      "url": "https://maurycyz.com/misc/domains/",
-      "date": "2026-09-09T00:00:00.000Z",
-      "source": "Maurycy Z.",
-      "sourceUrl": "https://maurycyz.com"
     },
     {
       "title": "React 19.3",
@@ -2331,6 +2228,111 @@
       "date": "2026-03-11T00:00:00.000Z",
       "source": "Kent C. Dodds",
       "sourceUrl": "https://kentcdodds.com/blog"
+    },
+    {
+      "title": "Examples for the tcpdump and dig man pages",
+      "url": "https://jvns.ca/blog/2026/03/10/examples-for-the-tcpdump-and-dig-man-pages/",
+      "date": "2026-03-10T00:00:00.000Z",
+      "source": "Julia Evans",
+      "sourceUrl": "https://jvns.ca"
+    },
+    {
+      "title": "Migrating to Workspaces and Nx",
+      "url": "https://kentcdodds.com/blog/migrating-to-workspaces-and-nx",
+      "date": "2026-03-10T00:00:00.000Z",
+      "source": "Kent C. Dodds",
+      "sourceUrl": "https://kentcdodds.com/blog"
+    },
+    {
+      "title": "Offloading FFmpeg with Cloudflare",
+      "url": "https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare",
+      "date": "2026-03-09T00:00:00.000Z",
+      "source": "Kent C. Dodds",
+      "sourceUrl": "https://kentcdodds.com/blog"
+    },
+    {
+      "title": "Announcing TypeScript 6.0 RC",
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-6-0-rc/",
+      "date": "2026-03-06T19:13:14.000Z",
+      "source": "TypeScript blog",
+      "sourceUrl": "https://devblogs.microsoft.com/typescript/"
+    },
+    {
+      "title": "The virtuous circle",
+      "url": "https://roe.dev/blog/virtuous-circle",
+      "date": "2026-03-03T00:00:00.000Z",
+      "source": "Daniel Roe",
+      "sourceUrl": "https://roe.dev"
+    },
+    {
+      "title": "External import maps, today!",
+      "url": "https://lea.verou.me/blog/2026/external-import-maps-today/",
+      "date": "2026-03-02T00:00:00.000Z",
+      "source": "Lea Verou",
+      "sourceUrl": "https://lea.verou.me"
+    },
+    {
+      "title": "The React Foundation: A New Home for React Hosted by the Linux Foundation",
+      "url": "https://react.dev/blog/2026/02/24/the-react-foundation",
+      "date": "2026-02-24T00:00:00.000Z",
+      "source": "React blog",
+      "sourceUrl": "https://react.dev/blog"
+    },
+    {
+      "title": "Building Semantic Search on my Content",
+      "url": "https://kentcdodds.com/blog/building-semantic-search-on-my-content",
+      "date": "2026-02-24T00:00:00.000Z",
+      "source": "Kent C. Dodds",
+      "sourceUrl": "https://kentcdodds.com/blog"
+    },
+    {
+      "title": "Helping YOU ask ME questions with AI",
+      "url": "https://kentcdodds.com/blog/helping-you-ask-me-questions-with-ai",
+      "date": "2026-02-24T00:00:00.000Z",
+      "source": "Kent C. Dodds",
+      "sourceUrl": "https://kentcdodds.com/blog"
+    },
+    {
+      "title": "Sprites on the Web",
+      "url": "https://www.joshwcomeau.com/animation/sprites/",
+      "date": "2026-02-23T11:00:00.000Z",
+      "source": "Josh W. Comeau",
+      "sourceUrl": "https://www.joshwcomeau.com"
+    },
+    {
+      "title": "Creating Query Abstractions",
+      "url": "https://tkdodo.eu/blog/creating-query-abstractions",
+      "date": "2026-02-23T00:00:00.000Z",
+      "source": "TkDodo",
+      "sourceUrl": "https://tkdodo.eu/blog"
+    },
+    {
+      "title": "CloudPebble Returns! Plus New Pure JavaScript and Round 2 SDK",
+      "url": "https://repebble.com/blog/cloudpebble-returns-plus-pure-javascript-and-round-2-sdk",
+      "date": "2026-02-20T00:00:00.000Z",
+      "source": "Eric Migicovsky",
+      "sourceUrl": "https://ericmigi.com"
+    },
+    {
+      "title": "How I used Cursor to Migrate Frameworks",
+      "url": "https://kentcdodds.com/blog/how-i-used-cursor-to-migrate-frameworks",
+      "date": "2026-02-20T00:00:00.000Z",
+      "source": "Kent C. Dodds",
+      "sourceUrl": "https://kentcdodds.com/blog"
+    },
+    {
+      "title": "Notes on clarifying man pages",
+      "url": "https://jvns.ca/blog/2026/02/18/man-pages/",
+      "date": "2026-02-18T00:00:00.000Z",
+      "source": "Julia Evans",
+      "sourceUrl": "https://jvns.ca"
+    },
+    {
+      "title": "February Pebble Production and Software Updates",
+      "url": "https://repebble.com/blog/february-pebble-production-and-software-updates",
+      "date": "2026-02-18T00:00:00.000Z",
+      "source": "Eric Migicovsky",
+      "sourceUrl": "https://ericmigi.com"
     }
   ]
 }
