@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T05:28:07.423Z",
+  "generatedAt": "2026-12-12T05:26:57.937Z",
   "sources": [
     {
       "name": "Alexander Opalic",
@@ -233,6 +233,76 @@
   ],
   "items": [
     {
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "date": "2026-12-11T23:52:35.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "date": "2026-12-11T22:30:41.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "date": "2026-12-11T21:16:05.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
+      "url": "https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/",
+      "date": "2026-12-11T21:10:00.000Z",
+      "source": "Jeff Geerling",
+      "sourceUrl": "https://www.jeffgeerling.com"
+    },
+    {
+      "title": "‘Rebuild What, Exactly?’",
+      "url": "https://samhenri.gold/blog/20261209-rebuild-what-exactly/",
+      "date": "2026-12-11T20:29:45.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "Loud",
+      "url": "https://idiallo.com/blog/loud",
+      "date": "2026-12-11T19:00:00.000Z",
+      "source": "Ibrahim Diallo",
+      "sourceUrl": "https://idiallo.com"
+    },
+    {
+      "title": "Dragon Labs CR-8 8-channel SDR is great for RF experiments",
+      "url": "https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/",
+      "date": "2026-12-11T15:00:00.000Z",
+      "source": "Jeff Geerling",
+      "sourceUrl": "https://www.jeffgeerling.com"
+    },
+    {
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "date": "2026-12-11T13:07:34.000Z",
+      "source": "Krebs on Security",
+      "sourceUrl": "https://krebsonsecurity.com"
+    },
+    {
+      "title": "WWW Ep264 From Chrome Devrel To Agent Orchestration Matt Gaunts AI Journey",
+      "url": "https://nerdy.dev/www-ep264-from-chrome-devrel-to-agent-orchestration-matt-gaunts-ai-journey?utm_source=rss",
+      "date": "2026-12-11T12:00:00.000Z",
+      "source": "Adam Argyle",
+      "sourceUrl": "https://nerdy.dev"
+    },
+    {
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "date": "2026-12-11T08:30:19.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
       "title": "Software factories should have a low output volume",
       "url": "https://seangoedecke.com/software-factories-should-have-a-low-output-volume/",
       "date": "2026-12-11T00:00:00.000Z",
@@ -373,13 +443,6 @@
       "sourceUrl": "https://simonwillison.net"
     },
     {
-      "title": "datasette-llama-server 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-      "date": "2026-12-09T22:49:53.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
       "title": "Local Note: This Is Why People Despise ‘Big Tech’ and AI Especially",
       "url": "https://6abc.com/post/market-street-bridge-pedestrian-closure-last-2028/20135293/",
       "date": "2026-12-09T21:50:19.000Z",
@@ -394,39 +457,11 @@
       "sourceUrl": "https://newsletter.pragmaticengineer.com"
     },
     {
-      "title": "datasette 1.0a48",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
-      "date": "2026-12-09T05:52:48.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
-      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
-      "date": "2026-12-09T04:01:29.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
-      "title": "More on the New MacOS 27.3 Warnings: ‘Two Steps Forward and an Awkward Shuffle Back?’",
-      "url": "https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/",
-      "date": "2026-12-09T04:00:00.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
-    },
-    {
       "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
       "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "date": "2026-12-09T00:42:14.000Z",
       "source": "Krebs on Security",
       "sourceUrl": "https://krebsonsecurity.com"
-    },
-    {
-      "title": "The Datasette JSON API (Datasette Advent Day 8)",
-      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
-      "date": "2026-12-08T23:58:28.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
     },
     {
       "title": "Self-hosting email is easier than ever",
@@ -1059,13 +1094,6 @@
       "sourceUrl": "https://nerdy.dev"
     },
     {
-      "title": "PropFLIP",
-      "url": "https://nerdy.dev/prop-flip?utm_source=rss",
-      "date": "2026-11-10T15:00:00.000Z",
-      "source": "Adam Argyle",
-      "sourceUrl": "https://nerdy.dev"
-    },
-    {
       "title": "Fragments: November 10",
       "url": "https://martinfowler.com/fragments/2026-11-10.html",
       "date": "2026-11-10T14:30:00.000Z",
@@ -1169,13 +1197,6 @@
       "date": "2026-11-05T00:00:00.000Z",
       "source": "VoidZero",
       "sourceUrl": "https://voidzero.dev/posts"
-    },
-    {
-      "title": "Goodhart's Law, but We Already Spent All Our Money",
-      "url": "https://idiallo.com/blog/we-spent-all-our-money-goodharts-law",
-      "date": "2026-11-04T08:00:00.000Z",
-      "source": "Ibrahim Diallo",
-      "sourceUrl": "https://idiallo.com"
     },
     {
       "title": "Indie game development with AI",
@@ -1304,13 +1325,6 @@
       "sourceUrl": "https://webkit.org/blog/"
     },
     {
-      "title": "Ubiquiti's $99 Vape Detector is actually pretty good",
-      "url": "https://www.jeffgeerling.com/blog/2026/ubiquiti-vape-detector-teardown/",
-      "date": "2026-10-23T13:00:00.000Z",
-      "source": "Jeff Geerling",
-      "sourceUrl": "https://www.jeffgeerling.com"
-    },
-    {
       "title": "Release Notes for Safari Technology Preview 255",
       "url": "https://webkit.org/blog/18482/release-notes-for-safari-technology-preview-255/",
       "date": "2026-10-22T21:22:48.000Z",
@@ -1337,13 +1351,6 @@
       "date": "2026-10-21T15:26:07.000Z",
       "source": "Krebs on Security",
       "sourceUrl": "https://krebsonsecurity.com"
-    },
-    {
-      "title": "Upgrade your PHP installs immediately to protect against php2shell",
-      "url": "https://www.jeffgeerling.com/blog/2026/php-vulnerability-php2shell/",
-      "date": "2026-10-21T14:10:00.000Z",
-      "source": "Jeff Geerling",
-      "sourceUrl": "https://www.jeffgeerling.com"
     },
     {
       "title": "Learning from pstack: Build Your Own Reliable Coding Agent Stack",
@@ -1379,13 +1386,6 @@
       "date": "2026-10-20T00:00:00.000Z",
       "source": "TkDodo",
       "sourceUrl": "https://tkdodo.eu/blog"
-    },
-    {
-      "title": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site",
-      "url": "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/",
-      "date": "2026-10-19T13:48:56.000Z",
-      "source": "Krebs on Security",
-      "sourceUrl": "https://krebsonsecurity.com"
     },
     {
       "title": "I think software teams will shrink to 2-4 people plus agents",
