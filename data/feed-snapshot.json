@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:26:57.937Z",
+  "generatedAt": "2026-12-13T05:26:20.384Z",
   "sources": [
     {
       "name": "Alexander Opalic",
@@ -233,6 +233,55 @@
   ],
   "items": [
     {
+      "title": "Software bugs are socially constructed",
+      "url": "https://seangoedecke.com/software-bugs-are-socially-constructed/",
+      "date": "2026-12-13T00:00:00.000Z",
+      "source": "Sean Goedecke",
+      "sourceUrl": "https://www.seangoedecke.com"
+    },
+    {
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "date": "2026-12-12T23:54:53.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "Copilot Money",
+      "url": "https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_120726&amp;promo=DARING",
+      "date": "2026-12-12T23:39:16.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "date": "2026-12-12T23:35:39.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings",
+      "url": "https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/",
+      "date": "2026-12-12T19:18:41.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "Original 2007 iPhone OS 1.0, Emulated on the Web",
+      "url": "https://2007.mobile/",
+      "date": "2026-12-12T18:16:19.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "Debugging Routers",
+      "url": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
+      "date": "2026-12-12T00:00:00.000Z",
+      "source": "Armin Ronacher's Thoughts and Writings",
+      "sourceUrl": "https://lucumr.pocoo.org"
+    },
+    {
       "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
       "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
       "date": "2026-12-11T23:52:35.000Z",
@@ -387,13 +436,6 @@
       "sourceUrl": "https://daringfireball.net"
     },
     {
-      "title": "Backblaze Customer Found a ‘Tracking Pixel’ That Sent User File Names to LinkedIn",
-      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-      "date": "2026-12-10T15:54:47.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
-    },
-    {
       "title": "Formal Methods Theater",
       "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
       "date": "2026-12-10T15:37:33.000Z",
@@ -420,34 +462,6 @@
       "date": "2026-12-10T01:39:20.000Z",
       "source": "Simon Willison",
       "sourceUrl": "https://simonwillison.net"
-    },
-    {
-      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-      "date": "2026-12-09T23:56:27.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
-      "title": "NASA Releases First Photos From Nancy Grace Roman Space Telescope",
-      "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
-      "date": "2026-12-09T23:25:00.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
-    },
-    {
-      "title": "datasette-llama-server-mac 1.1.1a0",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
-      "date": "2026-12-09T22:58:54.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
-      "title": "Local Note: This Is Why People Despise ‘Big Tech’ and AI Especially",
-      "url": "https://6abc.com/post/market-street-bridge-pedestrian-closure-last-2028/20135293/",
-      "date": "2026-12-09T21:50:19.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
     },
     {
       "title": "Building a bare-metal cloud provider with 48 people: Railway",
@@ -625,6 +639,13 @@
       "sourceUrl": "https://www.seangoedecke.com"
     },
     {
+      "title": "Effect UI for Vue Developers: Your First Component",
+      "url": "https://alexop.dev/posts/effect-ui-for-vue-developers-first-component/",
+      "date": "2026-11-28T10:00:00.000Z",
+      "source": "Alexander Opalic",
+      "sourceUrl": "https://alexop.dev"
+    },
+    {
       "title": "Bob’s Company",
       "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
       "date": "2026-11-28T00:00:00.000Z",
@@ -763,13 +784,6 @@
       "date": "2026-11-21T00:36:39.000Z",
       "source": "Krebs on Security",
       "sourceUrl": "https://krebsonsecurity.com"
-    },
-    {
-      "title": "Why output caching doesn't work",
-      "url": "https://seangoedecke.com/why-output-caching-doesnt-work/",
-      "date": "2026-11-21T00:00:00.000Z",
-      "source": "Sean Goedecke",
-      "sourceUrl": "https://www.seangoedecke.com"
     },
     {
       "title": "Fragments: November 20",
@@ -1416,13 +1430,6 @@
       "sourceUrl": "https://ghuntley.com"
     },
     {
-      "title": "The death of the software developer",
-      "url": "https://alexop.dev/posts/the-death-of-the-software-developer/",
-      "date": "2026-10-15T00:00:00.000Z",
-      "source": "Alexander Opalic",
-      "sourceUrl": "https://alexop.dev"
-    },
-    {
       "title": "Fit height to background pattern size with calc-size()",
       "url": "https://ishadeed.com/article/fit-height-background-pattern-calc-size/",
       "date": "2026-10-15T00:00:00.000Z",
@@ -1764,13 +1771,6 @@
       "date": "2026-09-06T05:02:46.000Z",
       "source": "Thorsten Ball",
       "sourceUrl": "https://registerspill.thorstenball.com"
-    },
-    {
-      "title": "Latent Powers",
-      "url": "https://lucumr.pocoo.org/2026/9/5/latent-powers/",
-      "date": "2026-09-05T00:00:00.000Z",
-      "source": "Armin Ronacher's Thoughts and Writings",
-      "sourceUrl": "https://lucumr.pocoo.org"
     },
     {
       "title": "Tales from the Void: August 2026 Recap",
