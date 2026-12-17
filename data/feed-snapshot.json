@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:22:56.154Z",
+  "generatedAt": "2026-12-17T05:23:32.349Z",
   "sources": [
     {
       "name": "Alexander Opalic",
@@ -179,7 +179,8 @@
       "name": "Kent Beck",
       "url": "https://tidyfirst.substack.com",
       "feed": "https://tidyfirst.substack.com/feed",
-      "ok": true
+      "ok": false,
+      "error": "HTTP 403"
     },
     {
       "name": "Hillel Wayne",
@@ -231,6 +232,55 @@
     }
   ],
   "items": [
+    {
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "date": "2026-12-16T23:54:15.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "Allison Johnson on What It’s Like Using ChatGPT’s Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "date": "2026-12-16T23:46:41.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "xkcd 3338: Internet Friends",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "date": "2026-12-16T22:17:40.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "Building AI agents with Angie Jones",
+      "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+      "date": "2026-12-16T17:06:32.000Z",
+      "source": "The Pragmatic Engineer",
+      "sourceUrl": "https://newsletter.pragmaticengineer.com"
+    },
+    {
+      "title": "Apple + Micron, Sitting in a Tree",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
+      "date": "2026-12-16T16:40:53.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "California Brown Pelican",
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "date": "2026-12-16T16:35:00.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "date": "2026-12-16T05:30:37.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
     {
       "title": "macOS 27 runs on Raspberry Pi 5 (bare metal XNU)",
       "url": "https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/",
@@ -323,32 +373,11 @@
       "sourceUrl": "https://daringfireball.net"
     },
     {
-      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
-      "date": "2026-12-14T23:52:55.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
-      "title": "Quoting Sarah Drasner",
-      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
-      "date": "2026-12-14T23:01:10.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
       "title": "The Xserve RAID Battery Module has an iBook G3 battery inside",
       "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
       "date": "2026-12-14T22:47:00.000Z",
       "source": "Jeff Geerling",
       "sourceUrl": "https://www.jeffgeerling.com"
-    },
-    {
-      "title": "sqlite-utils 4.4",
-      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-      "date": "2026-12-14T22:41:58.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
     },
     {
       "title": "Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’",
@@ -386,13 +415,6 @@
       "sourceUrl": "https://daringfireball.net"
     },
     {
-      "title": "Human Need: Beauty",
-      "url": "https://newsletter.kentbeck.com/p/human-need-beauty",
-      "date": "2026-12-14T12:31:00.000Z",
-      "source": "Kent Beck",
-      "sourceUrl": "https://tidyfirst.substack.com"
-    },
-    {
       "title": "automatically verifying software via loops of agony",
       "url": "https://ghuntley.com/agony/",
       "date": "2026-12-14T00:35:37.000Z",
@@ -405,20 +427,6 @@
       "date": "2026-12-14T00:00:00.000Z",
       "source": "Effect blog",
       "sourceUrl": "https://effect.website/blog"
-    },
-    {
-      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-      "date": "2026-12-13T23:45:15.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "date": "2026-12-13T22:16:51.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
     },
     {
       "title": "Software bugs are socially constructed",
@@ -440,20 +448,6 @@
       "date": "2026-12-13T00:00:00.000Z",
       "source": "Armin Ronacher's Thoughts and Writings",
       "sourceUrl": "https://lucumr.pocoo.org"
-    },
-    {
-      "title": "Copilot Money",
-      "url": "https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_120726&amp;promo=DARING",
-      "date": "2026-12-12T23:39:16.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
-    },
-    {
-      "title": "SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings",
-      "url": "https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/",
-      "date": "2026-12-12T19:18:41.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
     },
     {
       "title": "Debugging Routers",
@@ -540,13 +534,6 @@
       "sourceUrl": "https://www.jeffgeerling.com"
     },
     {
-      "title": "Separate Idea Generation from Evaluation",
-      "url": "https://newsletter.kentbeck.com/p/separate-idea-generation-from-evaluation-5b9",
-      "date": "2026-12-09T16:37:01.000Z",
-      "source": "Kent Beck",
-      "sourceUrl": "https://tidyfirst.substack.com"
-    },
-    {
       "title": "Building a bare-metal cloud provider with 48 people: Railway",
       "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
       "date": "2026-12-09T16:27:02.000Z",
@@ -573,13 +560,6 @@
       "date": "2026-12-08T16:59:28.000Z",
       "source": "The Pragmatic Engineer",
       "sourceUrl": "https://newsletter.pragmaticengineer.com"
-    },
-    {
-      "title": "Human Need: Flow",
-      "url": "https://newsletter.kentbeck.com/p/human-need-flow",
-      "date": "2026-12-08T14:02:14.000Z",
-      "source": "Kent Beck",
-      "sourceUrl": "https://tidyfirst.substack.com"
     },
     {
       "title": "The Raspberry Pi 5 can FINALLY go to sleep",
@@ -652,13 +632,6 @@
       "sourceUrl": "https://devblogs.microsoft.com/typescript/"
     },
     {
-      "title": "Human Needs >> Genie Needs",
-      "url": "https://newsletter.kentbeck.com/p/human-needs-genie-needs",
-      "date": "2026-12-04T14:14:27.000Z",
-      "source": "Kent Beck",
-      "sourceUrl": "https://tidyfirst.substack.com"
-    },
-    {
       "title": "AI mathematics does not rely on brute force",
       "url": "https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/",
       "date": "2026-12-04T00:00:00.000Z",
@@ -671,13 +644,6 @@
       "date": "2026-12-03T17:20:57.000Z",
       "source": "The Pragmatic Engineer",
       "sourceUrl": "https://newsletter.pragmaticengineer.com"
-    },
-    {
-      "title": "Post-IDE For Humans",
-      "url": "https://newsletter.kentbeck.com/p/post-ide-for-humans",
-      "date": "2026-12-03T17:10:07.000Z",
-      "source": "Kent Beck",
-      "sourceUrl": "https://tidyfirst.substack.com"
     },
     {
       "title": "How Ramp builds with AI",
@@ -806,13 +772,6 @@
       "sourceUrl": "https://newsletter.pragmaticengineer.com"
     },
     {
-      "title": "You Don’t Get Paid For What You Did, But For What You’re Going To Do",
-      "url": "https://newsletter.kentbeck.com/p/you-dont-get-paid-for-what-you-did",
-      "date": "2026-11-25T14:36:09.000Z",
-      "source": "Kent Beck",
-      "sourceUrl": "https://tidyfirst.substack.com"
-    },
-    {
       "title": "Abolish Lock Poisoning",
       "url": "https://lucumr.pocoo.org/2026/11/25/poisoning/",
       "date": "2026-11-25T00:00:00.000Z",
@@ -909,13 +868,6 @@
       "date": "2026-11-19T22:51:03.000Z",
       "source": "Bramus",
       "sourceUrl": "https://www.bram.us"
-    },
-    {
-      "title": "The Pulse: Is Amazon’s writing culture collapsing because of AI?",
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture",
-      "date": "2026-11-19T17:08:59.000Z",
-      "source": "The Pragmatic Engineer",
-      "sourceUrl": "https://newsletter.pragmaticengineer.com"
     },
     {
       "title": "My Least Favorite Example in Software Engineering",
@@ -1093,13 +1045,6 @@
       "sourceUrl": "https://martinfowler.com"
     },
     {
-      "title": "“Toil” is Contextual",
-      "url": "https://newsletter.kentbeck.com/p/toil-is-contextual",
-      "date": "2026-11-12T14:04:00.000Z",
-      "source": "Kent Beck",
-      "sourceUrl": "https://tidyfirst.substack.com"
-    },
-    {
       "title": "The Home Repo Pattern",
       "url": "https://www.aihero.dev/the-home-repo-pattern",
       "date": "2026-11-12T11:17:27.000Z",
@@ -1226,13 +1171,6 @@
       "sourceUrl": "https://martinfowler.com"
     },
     {
-      "title": "Thinkie: What Fact?",
-      "url": "https://newsletter.kentbeck.com/p/thinkie-what-fact",
-      "date": "2026-11-09T13:37:31.000Z",
-      "source": "Kent Beck",
-      "sourceUrl": "https://tidyfirst.substack.com"
-    },
-    {
       "title": "AI and Irontown",
       "url": "https://lucumr.pocoo.org/2026/11/9/irontown/",
       "date": "2026-11-09T00:00:00.000Z",
@@ -1345,13 +1283,6 @@
       "sourceUrl": "https://krebsonsecurity.com"
     },
     {
-      "title": "Not A Copier",
-      "url": "https://newsletter.kentbeck.com/p/not-a-copier",
-      "date": "2026-11-02T14:17:37.000Z",
-      "source": "Kent Beck",
-      "sourceUrl": "https://tidyfirst.substack.com"
-    },
-    {
       "title": "How I Use Grok Bot: 36 AI Agents in 9 Days",
       "url": "https://alexop.dev/posts/how-i-use-grok-bot/",
       "date": "2026-11-01T11:00:00.000Z",
@@ -1371,13 +1302,6 @@
       "date": "2026-10-31T00:00:00.000Z",
       "source": "Alexander Opalic",
       "sourceUrl": "https://alexop.dev"
-    },
-    {
-      "title": "Trust Is the Binding Constraint",
-      "url": "https://newsletter.kentbeck.com/p/trust-is-the-binding-constraint",
-      "date": "2026-10-30T13:02:54.000Z",
-      "source": "Kent Beck",
-      "sourceUrl": "https://tidyfirst.substack.com"
     },
     {
       "title": "Custom Voices With Qwen3-TTS",
@@ -2330,6 +2254,83 @@
       "date": "2026-04-13T12:00:00.000Z",
       "source": "Josh W. Comeau",
       "sourceUrl": "https://www.joshwcomeau.com"
+    },
+    {
+      "title": "The Vertical Codebase",
+      "url": "https://tkdodo.eu/blog/the-vertical-codebase",
+      "date": "2026-04-13T00:00:00.000Z",
+      "source": "TkDodo",
+      "sourceUrl": "https://tkdodo.eu/blog"
+    },
+    {
+      "title": "The Building Block Economy",
+      "url": "https://mitchellh.com/writing/building-block-economy",
+      "date": "2026-04-07T00:00:00.000Z",
+      "source": "Mitchell Hashimoto",
+      "sourceUrl": "https://mitchellh.com"
+    },
+    {
+      "title": "Spring 2026 Pebble App Contest + SDK Updates",
+      "url": "https://repebble.com/blog/spring-2026-pebble-app-contest",
+      "date": "2026-04-02T00:00:00.000Z",
+      "source": "Eric Migicovsky",
+      "sourceUrl": "https://ericmigi.com"
+    },
+    {
+      "title": "Pebble Time 2 Is In Mass Production!",
+      "url": "https://repebble.com/blog/pebble-time-2-is-in-mass-production",
+      "date": "2026-03-24T00:00:00.000Z",
+      "source": "Eric Migicovsky",
+      "sourceUrl": "https://ericmigi.com"
+    },
+    {
+      "title": "Announcing TypeScript 6.0",
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-6-0/",
+      "date": "2026-03-23T16:34:10.000Z",
+      "source": "TypeScript blog",
+      "sourceUrl": "https://devblogs.microsoft.com/typescript/"
+    },
+    {
+      "title": "Sneaky Header Blocker Trick",
+      "url": "https://www.joshwcomeau.com/css/header-blockers/",
+      "date": "2026-03-23T12:00:00.000Z",
+      "source": "Josh W. Comeau",
+      "sourceUrl": "https://www.joshwcomeau.com"
+    },
+    {
+      "title": "Test IDs are an a11y smell",
+      "url": "https://tkdodo.eu/blog/test-ids-are-an-a11y-smell",
+      "date": "2026-03-23T00:00:00.000Z",
+      "source": "TkDodo",
+      "sourceUrl": "https://tkdodo.eu/blog"
+    },
+    {
+      "title": "Implementing Hybrid Semantic + Lexical Search",
+      "url": "https://kentcdodds.com/blog/implementing-hybrid-semantic-lexical-search",
+      "date": "2026-03-16T00:00:00.000Z",
+      "source": "Kent C. Dodds",
+      "sourceUrl": "https://kentcdodds.com/blog"
+    },
+    {
+      "title": "Nuxt 4.4",
+      "url": "https://nuxt.com/blog/v4-4",
+      "date": "2026-03-12T00:00:00.000Z",
+      "source": "Nuxt blog",
+      "sourceUrl": "https://nuxt.com/blog"
+    },
+    {
+      "title": "Simplifying Containers with Cloudflare Sandboxes",
+      "url": "https://kentcdodds.com/blog/simplifying-containers-with-cloudflare-sandboxes",
+      "date": "2026-03-11T00:00:00.000Z",
+      "source": "Kent C. Dodds",
+      "sourceUrl": "https://kentcdodds.com/blog"
+    },
+    {
+      "title": "Examples for the tcpdump and dig man pages",
+      "url": "https://jvns.ca/blog/2026/03/10/examples-for-the-tcpdump-and-dig-man-pages/",
+      "date": "2026-03-10T00:00:00.000Z",
+      "source": "Julia Evans",
+      "sourceUrl": "https://jvns.ca"
     }
   ]
 }
