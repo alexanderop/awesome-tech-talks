@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:23:32.349Z",
+  "generatedAt": "2026-12-18T05:22:48.900Z",
   "sources": [
     {
       "name": "Alexander Opalic",
@@ -233,6 +233,104 @@
   ],
   "items": [
     {
+      "title": "XKCD: ‘Internet Friends’",
+      "url": "https://xkcd.com/3338/",
+      "date": "2026-12-18T00:34:21.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "date": "2026-12-18T00:27:27.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "The internet didn't get worse, you just got old",
+      "url": "https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+      "date": "2026-12-18T00:00:00.000Z",
+      "source": "Sean Goedecke",
+      "sourceUrl": "https://www.seangoedecke.com"
+    },
+    {
+      "title": "Reminder: Version Numbering Is Off-by-One in the OS 27 Cycle",
+      "url": "https://eclecticlight.co/2026/12/14/apple-has-just-released-updates-to-macos-golden-gate-27-3-tahoe-26-7-4-sequoia-15-8-4/",
+      "date": "2026-12-17T23:45:01.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "In-Store Good vs. At-Home Good",
+      "url": "https://medium.com/signal-v-noise/in-store-good-vs-at-home-good-ffc9001824b9",
+      "date": "2026-12-17T22:56:47.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "date": "2026-12-17T22:32:19.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "Release Notes for Safari Technology Preview 259",
+      "url": "https://webkit.org/blog/18688/release-notes-for-safari-technology-preview-259/",
+      "date": "2026-12-17T22:21:09.000Z",
+      "source": "WebKit blog",
+      "sourceUrl": "https://webkit.org/blog/"
+    },
+    {
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "date": "2026-12-17T21:14:21.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "★ Skydemo",
+      "url": "https://daringfireball.net/2026/12/skydemo",
+      "date": "2026-12-17T20:37:29.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+      "date": "2026-12-17T18:23:06.000Z",
+      "source": "The Pragmatic Engineer",
+      "sourceUrl": "https://newsletter.pragmaticengineer.com"
+    },
+    {
+      "title": "Owning the story and outsourcing visuals to AI",
+      "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+      "date": "2026-12-17T14:36:00.000Z",
+      "source": "Martin Fowler",
+      "sourceUrl": "https://martinfowler.com"
+    },
+    {
+      "title": "Threaded Animations in Safari 27.3",
+      "url": "https://webkit.org/blog/18684/threaded-animations-in-safari-27-3/",
+      "date": "2026-12-17T13:00:44.000Z",
+      "source": "WebKit blog",
+      "sourceUrl": "https://webkit.org/blog/"
+    },
+    {
+      "title": "datasette-enrichments-re2 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+      "date": "2026-12-17T01:02:01.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "re2-pyodide v1.1.20261208",
+      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+      "date": "2026-12-17T00:42:42.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
       "title": "Datasette Enrichments (Datasette Advent Day 16)",
       "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
       "date": "2026-12-16T23:54:15.000Z",
@@ -296,34 +394,6 @@
       "sourceUrl": "https://krebsonsecurity.com"
     },
     {
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-      "date": "2026-12-15T23:54:07.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "date": "2026-12-15T22:58:14.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
-      "title": "datasette-agent-sandbox 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-      "date": "2026-12-15T22:50:58.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
-      "title": "datasette-secrets 0.3a1",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
-      "date": "2026-12-15T22:27:05.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
       "title": "Apple Begins Mac Mini Final Assembly in Houston",
       "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
       "date": "2026-12-15T19:50:58.000Z",
@@ -343,13 +413,6 @@
       "date": "2026-12-15T17:37:25.000Z",
       "source": "The Pragmatic Engineer",
       "sourceUrl": "https://newsletter.pragmaticengineer.com"
-    },
-    {
-      "title": "Ask HN: How do I stop getting dumber",
-      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
-      "date": "2026-12-15T15:58:40.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
     },
     {
       "title": "Fragments: December 15",
@@ -380,39 +443,11 @@
       "sourceUrl": "https://www.jeffgeerling.com"
     },
     {
-      "title": "Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
-      "date": "2026-12-14T21:22:58.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
-    },
-    {
-      "title": "Apple’s 27.3 OS Releases Are Out, but They’re Punting to 27.4 (or Later) for Siri Recap and Live Rewind on Apple Watch",
-      "url": "https://sixcolors.com/post/2026/12/apple-releases-27-3-updates-with-a-new-health-app-and-more-but-no-siri-recap/",
-      "date": "2026-12-14T20:05:45.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
-    },
-    {
-      "title": "TinyHand",
-      "url": "https://tinyhand.app/",
-      "date": "2026-12-14T18:08:34.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
-    },
-    {
       "title": "WebKit Features for Safari 27.3",
       "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
       "date": "2026-12-14T18:00:29.000Z",
       "source": "WebKit blog",
       "sourceUrl": "https://webkit.org/blog/"
-    },
-    {
-      "title": "The Internet Archive: ‘Preserving 30 Years of Salon Journalism’",
-      "url": "https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/",
-      "date": "2026-12-14T17:57:53.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
     },
     {
       "title": "automatically verifying software via loops of agony",
@@ -779,13 +814,6 @@
       "sourceUrl": "https://lucumr.pocoo.org"
     },
     {
-      "title": "The Pragmatic Engineer Essay Challenge: Category Winners (Part 1)",
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
-      "date": "2026-11-24T19:16:38.000Z",
-      "source": "The Pragmatic Engineer",
-      "sourceUrl": "https://newsletter.pragmaticengineer.com"
-    },
-    {
       "title": "Armin Ronacher and Mario Zechner on Coding With Agents",
       "url": "https://www.aihero.dev/armin-ronacher-and-mario-zechner-on-coding-with-agents~fn8vd",
       "date": "2026-11-24T08:52:26.000Z",
@@ -802,13 +830,6 @@
     {
       "title": "When in doubt, flail about",
       "url": "https://seangoedecke.com/when-in-doubt-flail-about/",
-      "date": "2026-11-23T00:00:00.000Z",
-      "source": "Sean Goedecke",
-      "sourceUrl": "https://www.seangoedecke.com"
-    },
-    {
-      "title": "Notes on OpenAI's perplexity reveal",
-      "url": "https://seangoedecke.com/notes-on-openais-perplexity-reveal/",
       "date": "2026-11-23T00:00:00.000Z",
       "source": "Sean Goedecke",
       "sourceUrl": "https://www.seangoedecke.com"
@@ -1220,13 +1241,6 @@
       "sourceUrl": "https://idiallo.com"
     },
     {
-      "title": "The Data Product Platform Navigator",
-      "url": "https://martinfowler.com/articles/data-product-platform-nav.html",
-      "date": "2026-11-05T14:11:00.000Z",
-      "source": "Martin Fowler",
-      "sourceUrl": "https://martinfowler.com"
-    },
-    {
       "title": "Want to Rent an Internet Address at the White House?",
       "url": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
       "date": "2026-11-05T04:36:17.000Z",
@@ -1318,13 +1332,6 @@
       "sourceUrl": "https://nuxt.com/blog"
     },
     {
-      "title": "WebKit Features for Safari 27.2",
-      "url": "https://webkit.org/blog/18515/webkit-features-for-safari-27-2/",
-      "date": "2026-10-26T18:30:01.000Z",
-      "source": "WebKit blog",
-      "sourceUrl": "https://webkit.org/blog/"
-    },
-    {
       "title": "Some thoughts on hosting email",
       "url": "https://maurycyz.com/misc/email_thoughts/",
       "date": "2026-10-26T00:00:00.000Z",
@@ -1351,13 +1358,6 @@
       "date": "2026-10-24T00:00:00.000Z",
       "source": "Alexander Opalic",
       "sourceUrl": "https://alexop.dev"
-    },
-    {
-      "title": "WebKit Features for Safari 27.1",
-      "url": "https://webkit.org/blog/18486/webkit-features-for-safari-27-1/",
-      "date": "2026-10-23T17:00:59.000Z",
-      "source": "WebKit blog",
-      "sourceUrl": "https://webkit.org/blog/"
     },
     {
       "title": "GTA.js, a reimplementation of the 1997 Grand Theft Auto engine in JavaScript and WebGL",
