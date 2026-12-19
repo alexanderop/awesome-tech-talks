@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:22:48.900Z",
+  "generatedAt": "2026-12-19T05:23:22.859Z",
   "sources": [
     {
       "name": "Alexander Opalic",
@@ -233,6 +233,118 @@
   ],
   "items": [
     {
+      "title": "The Talk Show: ‘Scheme Theorists’",
+      "url": "https://daringfireball.net/thetalkshow/2026/12/18/ep-460",
+      "date": "2026-12-19T03:58:20.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "Ben Sandofsky’s iPhone 18 Pro Camera Review: The Everywhere Camera",
+      "url": "https://www.lux.camera/iphone-18-pro-review/",
+      "date": "2026-12-18T22:02:06.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "date": "2026-12-18T21:31:00.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "Ben Sandofsky’s iPhone Duo Camera Review",
+      "url": "https://www.lux.camera/iphone-duo-camera-review/",
+      "date": "2026-12-18T20:22:53.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "Tyler Stalman’s Photographer’s Review of the iPhone Duo",
+      "url": "https://www.youtube.com/watch?v=dxF1r2BMqjU",
+      "date": "2026-12-18T20:15:18.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "date": "2026-12-18T19:58:31.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "datasette-open-data-search 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "date": "2026-12-18T19:54:46.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "Introducing ❮img controls❯ for Spatial Photos and Panoramas",
+      "url": "https://webkit.org/blog/18691/introducing-img-controls-for-spatial-photos-and-panoramas/",
+      "date": "2026-12-18T19:30:08.000Z",
+      "source": "WebKit blog",
+      "sourceUrl": "https://webkit.org/blog/"
+    },
+    {
+      "title": "The iPhone Duo Is Marques Brownlee’s Phone of the Year",
+      "url": "https://www.youtube.com/watch?v=FKPw0JcmFrE",
+      "date": "2026-12-18T17:34:27.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "ijson-pyodide 3.6.0.post1",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "date": "2026-12-18T17:30:39.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "One of These News Organizations Is Not Like the Others",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "date": "2026-12-18T15:33:49.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "date": "2026-12-18T15:33:37.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "Jensen Huang Admitted to Affairs With More Foreign Women",
+      "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.urxw.dCW9GoiJstEy&amp;smid=nytcore-ios-share",
+      "date": "2026-12-18T15:19:43.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "FLAME — Marco Arment’s New MP3 Encoder",
+      "url": "https://mastodon.social/@marcoarment/117804529493248057",
+      "date": "2026-12-18T15:06:28.000Z",
+      "source": "Daring Fireball",
+      "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "Quoting Hang Xu",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "date": "2026-12-18T08:03:51.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "date": "2026-12-18T07:10:13.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
       "title": "XKCD: ‘Internet Friends’",
       "url": "https://xkcd.com/3338/",
       "date": "2026-12-18T00:34:21.000Z",
@@ -261,13 +373,6 @@
       "sourceUrl": "https://daringfireball.net"
     },
     {
-      "title": "In-Store Good vs. At-Home Good",
-      "url": "https://medium.com/signal-v-noise/in-store-good-vs-at-home-good-ffc9001824b9",
-      "date": "2026-12-17T22:56:47.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
-    },
-    {
       "title": "UK mountains in the Grand Canyon",
       "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
       "date": "2026-12-17T22:32:19.000Z",
@@ -287,13 +392,6 @@
       "date": "2026-12-17T21:14:21.000Z",
       "source": "Simon Willison",
       "sourceUrl": "https://simonwillison.net"
-    },
-    {
-      "title": "★ Skydemo",
-      "url": "https://daringfireball.net/2026/12/skydemo",
-      "date": "2026-12-17T20:37:29.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
     },
     {
       "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
@@ -317,67 +415,11 @@
       "sourceUrl": "https://webkit.org/blog/"
     },
     {
-      "title": "datasette-enrichments-re2 0.2a0",
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
-      "date": "2026-12-17T01:02:01.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
-      "title": "re2-pyodide v1.1.20261208",
-      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
-      "date": "2026-12-17T00:42:42.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
-      "title": "Datasette Enrichments (Datasette Advent Day 16)",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "date": "2026-12-16T23:54:15.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
-      "title": "Allison Johnson on What It’s Like Using ChatGPT’s Skydive",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "date": "2026-12-16T23:46:41.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
-    },
-    {
-      "title": "xkcd 3338: Internet Friends",
-      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-      "date": "2026-12-16T22:17:40.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
       "title": "Building AI agents with Angie Jones",
       "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
       "date": "2026-12-16T17:06:32.000Z",
       "source": "The Pragmatic Engineer",
       "sourceUrl": "https://newsletter.pragmaticengineer.com"
-    },
-    {
-      "title": "Apple + Micron, Sitting in a Tree",
-      "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
-      "date": "2026-12-16T16:40:53.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
-    },
-    {
-      "title": "California Brown Pelican",
-      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
-      "date": "2026-12-16T16:35:00.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
-      "title": "datasette 1.0a49",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
-      "date": "2026-12-16T05:30:37.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
     },
     {
       "title": "macOS 27 runs on Raspberry Pi 5 (bare metal XNU)",
@@ -394,20 +436,6 @@
       "sourceUrl": "https://krebsonsecurity.com"
     },
     {
-      "title": "Apple Begins Mac Mini Final Assembly in Houston",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-      "date": "2026-12-15T19:50:58.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
-    },
-    {
-      "title": "The Best Sign That Apple Has iPhone Duo Production Ramped Up: TV Commercials",
-      "url": "https://www.youtube.com/watch?v=6DPaNzHxq-w",
-      "date": "2026-12-15T18:26:01.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
-    },
-    {
       "title": "One dev, a new language, three months: the story of Exact",
       "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
       "date": "2026-12-15T17:37:25.000Z",
@@ -420,20 +448,6 @@
       "date": "2026-12-15T14:29:00.000Z",
       "source": "Martin Fowler",
       "sourceUrl": "https://martinfowler.com"
-    },
-    {
-      "title": "[Sponsor] WorkOS: Give AI Agents Their Own Identity",
-      "url": "https://www.agentauth.com/?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026",
-      "date": "2026-12-15T01:14:14.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
-    },
-    {
-      "title": "By the Way, Those Siri AI By-the-Way’s Suck",
-      "url": "https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates",
-      "date": "2026-12-15T01:05:24.000Z",
-      "source": "Daring Fireball",
-      "sourceUrl": "https://daringfireball.net"
     },
     {
       "title": "The Xserve RAID Battery Module has an iBook G3 battery inside",
@@ -1281,13 +1295,6 @@
       "date": "2026-11-03T18:06:44.000Z",
       "source": "Hillel Wayne",
       "sourceUrl": "https://buttondown.com/hillelwayne"
-    },
-    {
-      "title": "Introducing Adaptive Dark Mode",
-      "url": "https://webkit.org/blog/18541/introducing-adaptive-dark-mode/",
-      "date": "2026-11-03T18:00:35.000Z",
-      "source": "WebKit blog",
-      "sourceUrl": "https://webkit.org/blog/"
     },
     {
       "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
@@ -2324,13 +2331,6 @@
       "date": "2026-03-11T00:00:00.000Z",
       "source": "Kent C. Dodds",
       "sourceUrl": "https://kentcdodds.com/blog"
-    },
-    {
-      "title": "Examples for the tcpdump and dig man pages",
-      "url": "https://jvns.ca/blog/2026/03/10/examples-for-the-tcpdump-and-dig-man-pages/",
-      "date": "2026-03-10T00:00:00.000Z",
-      "source": "Julia Evans",
-      "sourceUrl": "https://jvns.ca"
     }
   ]
 }
