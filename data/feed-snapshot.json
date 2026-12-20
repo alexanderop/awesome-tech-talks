@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:23:22.859Z",
+  "generatedAt": "2026-12-20T05:22:31.381Z",
   "sources": [
     {
       "name": "Alexander Opalic",
@@ -11,7 +11,8 @@
       "name": "Julia Evans",
       "url": "https://jvns.ca",
       "feed": "https://jvns.ca/atom.xml",
-      "ok": true
+      "ok": false,
+      "error": "fetch failed"
     },
     {
       "name": "Simon Willison",
@@ -233,11 +234,53 @@
   ],
   "items": [
     {
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "date": "2026-12-19T23:56:01.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "date": "2026-12-19T21:53:24.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "Configurable spring animations in pure CSS with CSS Mixins",
+      "url": "https://www.bram.us/2026/12/19/configurable-spring-animations-in-pure-css-with-css-mixins/",
+      "date": "2026-12-19T20:39:29.000Z",
+      "source": "Bramus",
+      "sourceUrl": "https://www.bram.us"
+    },
+    {
+      "title": "CSS animation-speed with CSS Typed Arithmetic",
+      "url": "https://www.bram.us/2026/12/19/css-animation-speed-with-css-typed-arithmetic/",
+      "date": "2026-12-19T15:48:15.000Z",
+      "source": "Bramus",
+      "sourceUrl": "https://www.bram.us"
+    },
+    {
+      "title": "10 Interesting Ideas from Rattle, Anthropic's New Programming Language",
+      "url": "https://alexop.dev/posts/how-would-you-design-a-programming-language-for-ai-agents/",
+      "date": "2026-12-19T09:00:00.000Z",
+      "source": "Alexander Opalic",
+      "sourceUrl": "https://alexop.dev"
+    },
+    {
       "title": "The Talk Show: ‘Scheme Theorists’",
       "url": "https://daringfireball.net/thetalkshow/2026/12/18/ep-460",
       "date": "2026-12-19T03:58:20.000Z",
       "source": "Daring Fireball",
       "sourceUrl": "https://daringfireball.net"
+    },
+    {
+      "title": "How I Made Related Posts in Astro 55× Faster with Local Embeddings",
+      "url": "https://alexop.dev/posts/how-i-improved-related-posts-astro-embeddings/",
+      "date": "2026-12-19T00:00:00.000Z",
+      "source": "Alexander Opalic",
+      "sourceUrl": "https://alexop.dev"
     },
     {
       "title": "Ben Sandofsky’s iPhone 18 Pro Camera Review: The Everywhere Camera",
@@ -373,25 +416,11 @@
       "sourceUrl": "https://daringfireball.net"
     },
     {
-      "title": "UK mountains in the Grand Canyon",
-      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-      "date": "2026-12-17T22:32:19.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
       "title": "Release Notes for Safari Technology Preview 259",
       "url": "https://webkit.org/blog/18688/release-notes-for-safari-technology-preview-259/",
       "date": "2026-12-17T22:21:09.000Z",
       "source": "WebKit blog",
       "sourceUrl": "https://webkit.org/blog/"
-    },
-    {
-      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
-      "date": "2026-12-17T21:14:21.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
     },
     {
       "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
@@ -1381,13 +1410,6 @@
       "sourceUrl": "https://buttondown.com/hillelwayne"
     },
     {
-      "title": "Learning from pstack: Build Your Own Reliable Coding Agent Stack",
-      "url": "https://alexop.dev/posts/learning-from-pstack/",
-      "date": "2026-10-21T00:00:00.000Z",
-      "source": "Alexander Opalic",
-      "sourceUrl": "https://alexop.dev"
-    },
-    {
       "title": "Announcing TypeScript 7.1 Beta",
       "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-beta/",
       "date": "2026-10-20T17:53:06.000Z",
@@ -1414,13 +1436,6 @@
       "date": "2026-10-20T00:00:00.000Z",
       "source": "TkDodo",
       "sourceUrl": "https://tkdodo.eu/blog"
-    },
-    {
-      "title": "I think software teams will shrink to 2-4 people plus agents",
-      "url": "https://alexop.dev/posts/software-teams-will-shrink-to-2-4-people-plus-agents/",
-      "date": "2026-10-18T00:00:00.000Z",
-      "source": "Alexander Opalic",
-      "sourceUrl": "https://alexop.dev"
     },
     {
       "title": "pooling OpenAI subscriptions and bypassing regional inference capacity limits",
@@ -1605,13 +1620,6 @@
       "sourceUrl": "https://voidzero.dev/posts"
     },
     {
-      "title": "Replacing the old battery on rechargeable bike lights",
-      "url": "https://jvns.ca/blog/2026/09/27/replacing-the-old-battery-on-rechargeable-bike-lights/",
-      "date": "2026-09-27T00:00:00.000Z",
-      "source": "Julia Evans",
-      "sourceUrl": "https://jvns.ca"
-    },
-    {
       "title": "Joy & Curiosity #101",
       "url": "https://registerspill.thorstenball.com/p/joy-and-curiosity-101",
       "date": "2026-09-26T05:52:02.000Z",
@@ -1645,20 +1653,6 @@
       "date": "2026-09-23T00:00:00.000Z",
       "source": "Sandro Maglione",
       "sourceUrl": "https://www.sandromaglione.com"
-    },
-    {
-      "title": "New in Chrome 154: iframes that automatically resize themselves to their content",
-      "url": "https://www.bram.us/2026/09/23/responsive-iframes/",
-      "date": "2026-09-22T22:15:05.000Z",
-      "source": "Bramus",
-      "sourceUrl": "https://www.bram.us"
-    },
-    {
-      "title": "Ship cleaner packages (without the ./dist or ./src folder) by publishing a subfolder to NPM",
-      "url": "https://www.bram.us/2026/09/20/npm-publish-subfolder/",
-      "date": "2026-09-20T17:38:20.000Z",
-      "source": "Bramus",
-      "sourceUrl": "https://www.bram.us"
     },
     {
       "title": "Joy & Curiosity #100",
@@ -1962,13 +1956,6 @@
       "sourceUrl": "https://mitchellh.com"
     },
     {
-      "title": "Some more things about Django I've been enjoying",
-      "url": "https://jvns.ca/blog/2026/07/21/more-nice-django-things/",
-      "date": "2026-07-21T00:00:00.000Z",
-      "source": "Julia Evans",
-      "sourceUrl": "https://jvns.ca"
-    },
-    {
       "title": "Software Factories, Light and Dark",
       "url": "https://addyosmani.com/blog/software-factories/",
       "date": "2026-07-20T00:00:00.000Z",
@@ -1988,13 +1975,6 @@
       "date": "2026-07-18T10:00:00.000Z",
       "source": "Nuxt blog",
       "sourceUrl": "https://nuxt.com/blog"
-    },
-    {
-      "title": "Learning a few things about running SQLite",
-      "url": "https://jvns.ca/blog/2026/07/17/learning-about-running-sqlite/",
-      "date": "2026-07-17T00:00:00.000Z",
-      "source": "Julia Evans",
-      "sourceUrl": "https://jvns.ca"
     },
     {
       "title": "Own the Outer Loop",
@@ -2165,13 +2145,6 @@
       "sourceUrl": "https://ishadeed.com"
     },
     {
-      "title": "Moving away from Tailwind, and learning to structure my CSS",
-      "url": "https://jvns.ca/blog/2026/05/15/moving-away-from-tailwind--and-learning-to-structure-my-css-/",
-      "date": "2026-05-15T00:00:00.000Z",
-      "source": "Julia Evans",
-      "sourceUrl": "https://jvns.ca"
-    },
-    {
       "title": "A few words on DS4",
       "url": "http://antirez.com/news/165",
       "date": "2026-05-14T22:22:45.000Z",
@@ -2186,25 +2159,11 @@
       "sourceUrl": "https://antirez.com"
     },
     {
-      "title": "Links to CSS colour palettes",
-      "url": "https://jvns.ca/blog/2026/05/04/css-colour-palettes/",
-      "date": "2026-05-04T00:00:00.000Z",
-      "source": "Julia Evans",
-      "sourceUrl": "https://jvns.ca"
-    },
-    {
       "title": "Media Queries Range Syntax",
       "url": "https://ishadeed.com/article/range-syntax/",
       "date": "2026-05-04T00:00:00.000Z",
       "source": "Ahmad Shadeed",
       "sourceUrl": "https://ishadeed.com"
-    },
-    {
-      "title": "Testing Vue components in the browser",
-      "url": "https://jvns.ca/blog/2026/05/02/testing-vue-components-in-the-browser/",
-      "date": "2026-05-02T00:00:00.000Z",
-      "source": "Julia Evans",
-      "sourceUrl": "https://jvns.ca"
     },
     {
       "title": "Introducing the Nuxt Agent",
@@ -2331,6 +2290,48 @@
       "date": "2026-03-11T00:00:00.000Z",
       "source": "Kent C. Dodds",
       "sourceUrl": "https://kentcdodds.com/blog"
+    },
+    {
+      "title": "Migrating to Workspaces and Nx",
+      "url": "https://kentcdodds.com/blog/migrating-to-workspaces-and-nx",
+      "date": "2026-03-10T00:00:00.000Z",
+      "source": "Kent C. Dodds",
+      "sourceUrl": "https://kentcdodds.com/blog"
+    },
+    {
+      "title": "Offloading FFmpeg with Cloudflare",
+      "url": "https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare",
+      "date": "2026-03-09T00:00:00.000Z",
+      "source": "Kent C. Dodds",
+      "sourceUrl": "https://kentcdodds.com/blog"
+    },
+    {
+      "title": "Announcing TypeScript 6.0 RC",
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-6-0-rc/",
+      "date": "2026-03-06T19:13:14.000Z",
+      "source": "TypeScript blog",
+      "sourceUrl": "https://devblogs.microsoft.com/typescript/"
+    },
+    {
+      "title": "The virtuous circle",
+      "url": "https://roe.dev/blog/virtuous-circle",
+      "date": "2026-03-03T00:00:00.000Z",
+      "source": "Daniel Roe",
+      "sourceUrl": "https://roe.dev"
+    },
+    {
+      "title": "External import maps, today!",
+      "url": "https://lea.verou.me/blog/2026/external-import-maps-today/",
+      "date": "2026-03-02T00:00:00.000Z",
+      "source": "Lea Verou",
+      "sourceUrl": "https://lea.verou.me"
+    },
+    {
+      "title": "The React Foundation: A New Home for React Hosted by the Linux Foundation",
+      "url": "https://react.dev/blog/2026/02/24/the-react-foundation",
+      "date": "2026-02-24T00:00:00.000Z",
+      "source": "React blog",
+      "sourceUrl": "https://react.dev/blog"
     }
   ]
 }
