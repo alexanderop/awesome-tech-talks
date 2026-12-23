@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T05:24:48.509Z",
+  "generatedAt": "2026-12-23T05:23:19.781Z",
   "sources": [
     {
       "name": "Alexander Opalic",
@@ -233,6 +233,62 @@
   ],
   "items": [
     {
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "date": "2026-12-22T23:58:27.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "date": "2026-12-22T23:57:20.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "date": "2026-12-22T23:53:09.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "asgi-gzip 0.4",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "date": "2026-12-22T23:49:26.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "My Favorite Games Of 2026",
+      "url": "https://nerdy.dev/my-favorite-games-of-2026?utm_source=rss",
+      "date": "2026-12-22T17:30:00.000Z",
+      "source": "Adam Argyle",
+      "sourceUrl": "https://nerdy.dev"
+    },
+    {
+      "title": "My challenge to everyone making TLA+ model checkers",
+      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+      "date": "2026-12-22T17:07:43.000Z",
+      "source": "Hillel Wayne",
+      "sourceUrl": "https://buttondown.com/hillelwayne"
+    },
+    {
+      "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+      "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+      "date": "2026-12-22T15:35:03.000Z",
+      "source": "The Pragmatic Engineer",
+      "sourceUrl": "https://newsletter.pragmaticengineer.com"
+    },
+    {
+      "title": "What's that file on your computer?",
+      "url": "https://idiallo.com/blog/whats-that-file-on-your-computer",
+      "date": "2026-12-22T08:00:00.000Z",
+      "source": "Ibrahim Diallo",
+      "sourceUrl": "https://idiallo.com"
+    },
+    {
       "title": "2026 was another great year for this blog",
       "url": "https://seangoedecke.com/2026-wrapup/",
       "date": "2026-12-22T00:00:00.000Z",
@@ -366,6 +422,13 @@
       "sourceUrl": "https://www.aihero.dev"
     },
     {
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+      "date": "2026-12-21T04:55:00.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
       "title": "Designing a navigation in the browser",
       "url": "https://ishadeed.com/article/navigation-in-the-browser/",
       "date": "2026-12-21T00:00:00.000Z",
@@ -429,13 +492,6 @@
       "sourceUrl": "https://simonwillison.net"
     },
     {
-      "title": "Quoting Maciej Cegłowski",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "date": "2026-12-19T21:53:24.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
       "title": "Configurable spring animations in pure CSS with CSS Mixins",
       "url": "https://www.bram.us/2026/12/19/configurable-spring-animations-in-pure-css-with-css-mixins/",
       "date": "2026-12-19T20:39:29.000Z",
@@ -478,13 +534,6 @@
       "sourceUrl": "https://daringfireball.net"
     },
     {
-      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-      "date": "2026-12-18T21:31:00.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
       "title": "Ben Sandofsky’s iPhone Duo Camera Review",
       "url": "https://www.lux.camera/iphone-duo-camera-review/",
       "date": "2026-12-18T20:22:53.000Z",
@@ -499,20 +548,6 @@
       "sourceUrl": "https://daringfireball.net"
     },
     {
-      "title": "datasette-import-from-url 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-      "date": "2026-12-18T19:58:31.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
-      "title": "datasette-open-data-search 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-      "date": "2026-12-18T19:54:46.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
       "title": "Introducing ❮img controls❯ for Spatial Photos and Panoramas",
       "url": "https://webkit.org/blog/18691/introducing-img-controls-for-spatial-photos-and-panoramas/",
       "date": "2026-12-18T19:30:08.000Z",
@@ -525,13 +560,6 @@
       "date": "2026-12-18T17:34:27.000Z",
       "source": "Daring Fireball",
       "sourceUrl": "https://daringfireball.net"
-    },
-    {
-      "title": "ijson-pyodide 3.6.0.post1",
-      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-      "date": "2026-12-18T17:30:39.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
     },
     {
       "title": "One of These News Organizations Is Not Like the Others",
@@ -989,13 +1017,6 @@
       "sourceUrl": "https://www.jeffgeerling.com"
     },
     {
-      "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
-      "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
-      "date": "2026-11-25T17:31:32.000Z",
-      "source": "The Pragmatic Engineer",
-      "sourceUrl": "https://newsletter.pragmaticengineer.com"
-    },
-    {
       "title": "Abolish Lock Poisoning",
       "url": "https://lucumr.pocoo.org/2026/11/25/poisoning/",
       "date": "2026-11-25T00:00:00.000Z",
@@ -1276,13 +1297,6 @@
       "sourceUrl": "https://krebsonsecurity.com"
     },
     {
-      "title": "WWW Ep259 Your AI Agents Dont Need You Anymore",
-      "url": "https://nerdy.dev/www-ep259-your-ai-agents-dont-need-you-anymore?utm_source=rss",
-      "date": "2026-11-10T18:00:00.000Z",
-      "source": "Adam Argyle",
-      "sourceUrl": "https://nerdy.dev"
-    },
-    {
       "title": "Fragments: November 10",
       "url": "https://martinfowler.com/fragments/2026-11-10.html",
       "date": "2026-11-10T14:30:00.000Z",
@@ -1309,13 +1323,6 @@
       "date": "2026-11-08T00:00:00.000Z",
       "source": "Maurycy Z.",
       "sourceUrl": "https://maurycyz.com"
-    },
-    {
-      "title": "Writing English is Solved",
-      "url": "https://idiallo.com/byte-size/english-is-solved",
-      "date": "2026-11-06T08:00:00.000Z",
-      "source": "Ibrahim Diallo",
-      "sourceUrl": "https://idiallo.com"
     },
     {
       "title": "A bit about email",
@@ -2016,13 +2023,6 @@
       "date": "2026-07-15T00:00:00.000Z",
       "source": "Addy Osmani",
       "sourceUrl": "https://addyosmani.com"
-    },
-    {
-      "title": "I'm still alive",
-      "url": "https://buttondown.com/hillelwayne/archive/im-still-alive/",
-      "date": "2026-07-14T16:15:07.000Z",
-      "source": "Hillel Wayne",
-      "sourceUrl": "https://buttondown.com/hillelwayne"
     },
     {
       "title": "Pebble Mega Update - July 2026",
