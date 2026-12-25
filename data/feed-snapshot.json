@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T05:23:16.446Z",
+  "generatedAt": "2026-12-25T05:23:40.590Z",
   "sources": [
     {
       "name": "Alexander Opalic",
@@ -23,7 +23,8 @@
       "name": "Sean Goedecke",
       "url": "https://www.seangoedecke.com",
       "feed": "https://www.seangoedecke.com/rss.xml",
-      "ok": true
+      "ok": false,
+      "error": "The operation was aborted due to timeout"
     },
     {
       "name": "Jeff Geerling",
@@ -233,6 +234,27 @@
   ],
   "items": [
     {
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "date": "2026-12-24T22:58:15.000Z",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net"
+    },
+    {
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "date": "2026-12-24T15:00:00.000Z",
+      "source": "Jeff Geerling",
+      "sourceUrl": "https://www.jeffgeerling.com"
+    },
+    {
+      "title": "Flop-a-Prop on Scroll",
+      "url": "https://nerdy.dev/scroll-flips-a-prop?utm_source=rss",
+      "date": "2026-12-24T06:25:36.000Z",
+      "source": "Adam Argyle",
+      "sourceUrl": "https://nerdy.dev"
+    },
+    {
       "title": "Datasette Edit (Datasette Advent Day 23)",
       "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
       "date": "2026-12-23T23:55:15.000Z",
@@ -357,13 +379,6 @@
       "date": "2026-12-22T08:00:00.000Z",
       "source": "Ibrahim Diallo",
       "sourceUrl": "https://idiallo.com"
-    },
-    {
-      "title": "2026 was another great year for this blog",
-      "url": "https://seangoedecke.com/2026-wrapup/",
-      "date": "2026-12-22T00:00:00.000Z",
-      "source": "Sean Goedecke",
-      "sourceUrl": "https://www.seangoedecke.com"
     },
     {
       "title": "Quoting Artificial Analysis",
@@ -492,13 +507,6 @@
       "sourceUrl": "https://www.aihero.dev"
     },
     {
-      "title": "Fetching and streaming user-provided URLs with safehttpx",
-      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
-      "date": "2026-12-21T04:55:00.000Z",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net"
-    },
-    {
       "title": "Designing a navigation in the browser",
       "url": "https://ishadeed.com/article/navigation-in-the-browser/",
       "date": "2026-12-21T00:00:00.000Z",
@@ -625,13 +633,6 @@
       "sourceUrl": "https://daringfireball.net"
     },
     {
-      "title": "The internet didn't get worse, you just got old",
-      "url": "https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
-      "date": "2026-12-18T00:00:00.000Z",
-      "source": "Sean Goedecke",
-      "sourceUrl": "https://www.seangoedecke.com"
-    },
-    {
       "title": "Release Notes for Safari Technology Preview 259",
       "url": "https://webkit.org/blog/18688/release-notes-for-safari-technology-preview-259/",
       "date": "2026-12-17T22:21:09.000Z",
@@ -730,20 +731,6 @@
       "sourceUrl": "https://effect.website/blog"
     },
     {
-      "title": "Software bugs are socially constructed",
-      "url": "https://seangoedecke.com/software-bugs-are-socially-constructed/",
-      "date": "2026-12-13T00:00:00.000Z",
-      "source": "Sean Goedecke",
-      "sourceUrl": "https://www.seangoedecke.com"
-    },
-    {
-      "title": "AI cyberattacks will be good for software engineers",
-      "url": "https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/",
-      "date": "2026-12-13T00:00:00.000Z",
-      "source": "Sean Goedecke",
-      "sourceUrl": "https://www.seangoedecke.com"
-    },
-    {
       "title": "A Language For Nobody",
       "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
       "date": "2026-12-13T00:00:00.000Z",
@@ -791,13 +778,6 @@
       "date": "2026-12-11T12:00:00.000Z",
       "source": "Adam Argyle",
       "sourceUrl": "https://nerdy.dev"
-    },
-    {
-      "title": "Software factories should have a low output volume",
-      "url": "https://seangoedecke.com/software-factories-should-have-a-low-output-volume/",
-      "date": "2026-12-11T00:00:00.000Z",
-      "source": "Sean Goedecke",
-      "sourceUrl": "https://www.seangoedecke.com"
     },
     {
       "title": "Release Notes for Safari Technology Preview 258",
@@ -891,13 +871,6 @@
       "sourceUrl": "https://nerdy.dev"
     },
     {
-      "title": "Relentless positivity in big tech companies",
-      "url": "https://seangoedecke.com/relentless-positivity-in-big-tech-companies/",
-      "date": "2026-12-07T00:00:00.000Z",
-      "source": "Sean Goedecke",
-      "sourceUrl": "https://www.seangoedecke.com"
-    },
-    {
       "title": "This Week in Effect - 147",
       "url": "https://effect.website/blog/this-week-in-effect/147/",
       "date": "2026-12-07T00:00:00.000Z",
@@ -933,13 +906,6 @@
       "sourceUrl": "https://devblogs.microsoft.com/typescript/"
     },
     {
-      "title": "AI mathematics does not rely on brute force",
-      "url": "https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/",
-      "date": "2026-12-04T00:00:00.000Z",
-      "source": "Sean Goedecke",
-      "sourceUrl": "https://www.seangoedecke.com"
-    },
-    {
       "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
       "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
       "date": "2026-12-03T17:20:57.000Z",
@@ -968,13 +934,6 @@
       "sourceUrl": "https://www.joshwcomeau.com"
     },
     {
-      "title": "You have to be disagreeable to use AI well",
-      "url": "https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/",
-      "date": "2026-12-01T00:00:00.000Z",
-      "source": "Sean Goedecke",
-      "sourceUrl": "https://www.seangoedecke.com"
-    },
-    {
       "title": "Tales from the Void: November 2026 Recap",
       "url": "https://voidzero.dev/posts/whats-new-nov-2026",
       "date": "2026-12-01T00:00:00.000Z",
@@ -996,13 +955,6 @@
       "sourceUrl": "https://www.joshwcomeau.com"
     },
     {
-      "title": "Just pick the smarter model",
-      "url": "https://seangoedecke.com/just-pick-the-smarter-model/",
-      "date": "2026-11-29T00:00:00.000Z",
-      "source": "Sean Goedecke",
-      "sourceUrl": "https://www.seangoedecke.com"
-    },
-    {
       "title": "Effect UI for Vue Developers: Your First Component",
       "url": "https://alexop.dev/posts/effect-ui-for-vue-developers-first-component/",
       "date": "2026-11-28T10:00:00.000Z",
@@ -1022,13 +974,6 @@
       "date": "2026-11-27T05:18:00.000Z",
       "source": "Jeff Geerling",
       "sourceUrl": "https://www.jeffgeerling.com"
-    },
-    {
-      "title": "Who gets to decide if something is written by AI?",
-      "url": "https://seangoedecke.com/who-gets-to-decide-if-something-is-written-by-ai/",
-      "date": "2026-11-27T00:00:00.000Z",
-      "source": "Sean Goedecke",
-      "sourceUrl": "https://www.seangoedecke.com"
     },
     {
       "title": "Effect UI: Bringing Effect to the Frontend",
@@ -1248,13 +1193,6 @@
       "sourceUrl": "https://alexop.dev"
     },
     {
-      "title": "Ops needs friction",
-      "url": "https://www.jeffgeerling.com/blog/2026/ops-needs-friction/",
-      "date": "2026-11-14T16:30:00.000Z",
-      "source": "Jeff Geerling",
-      "sourceUrl": "https://www.jeffgeerling.com"
-    },
-    {
       "title": "Formal Verification for Vue Developers: No Math Required",
       "url": "https://alexop.dev/posts/formal-verification-for-web-developers/",
       "date": "2026-11-14T00:00:00.000Z",
@@ -1293,13 +1231,6 @@
       "title": "WWW Ep260 Will AI Kill Us All Jev Says 87",
       "url": "https://nerdy.dev/www-ep260-will-ai-kill-us-all-jev-says-87?utm_source=rss",
       "date": "2026-11-12T08:00:00.000Z",
-      "source": "Adam Argyle",
-      "sourceUrl": "https://nerdy.dev"
-    },
-    {
-      "title": "Animation Evolution",
-      "url": "https://nerdy.dev/animation-evolution?utm_source=rss",
-      "date": "2026-11-12T03:12:01.000Z",
       "source": "Adam Argyle",
       "sourceUrl": "https://nerdy.dev"
     },
@@ -2329,6 +2260,76 @@
       "title": "Implementing Hybrid Semantic + Lexical Search",
       "url": "https://kentcdodds.com/blog/implementing-hybrid-semantic-lexical-search",
       "date": "2026-03-16T00:00:00.000Z",
+      "source": "Kent C. Dodds",
+      "sourceUrl": "https://kentcdodds.com/blog"
+    },
+    {
+      "title": "Nuxt 4.4",
+      "url": "https://nuxt.com/blog/v4-4",
+      "date": "2026-03-12T00:00:00.000Z",
+      "source": "Nuxt blog",
+      "sourceUrl": "https://nuxt.com/blog"
+    },
+    {
+      "title": "Simplifying Containers with Cloudflare Sandboxes",
+      "url": "https://kentcdodds.com/blog/simplifying-containers-with-cloudflare-sandboxes",
+      "date": "2026-03-11T00:00:00.000Z",
+      "source": "Kent C. Dodds",
+      "sourceUrl": "https://kentcdodds.com/blog"
+    },
+    {
+      "title": "Examples for the tcpdump and dig man pages",
+      "url": "https://jvns.ca/blog/2026/03/10/examples-for-the-tcpdump-and-dig-man-pages/",
+      "date": "2026-03-10T00:00:00.000Z",
+      "source": "Julia Evans",
+      "sourceUrl": "https://jvns.ca"
+    },
+    {
+      "title": "Migrating to Workspaces and Nx",
+      "url": "https://kentcdodds.com/blog/migrating-to-workspaces-and-nx",
+      "date": "2026-03-10T00:00:00.000Z",
+      "source": "Kent C. Dodds",
+      "sourceUrl": "https://kentcdodds.com/blog"
+    },
+    {
+      "title": "Offloading FFmpeg with Cloudflare",
+      "url": "https://kentcdodds.com/blog/offloading-ffmpeg-with-cloudflare",
+      "date": "2026-03-09T00:00:00.000Z",
+      "source": "Kent C. Dodds",
+      "sourceUrl": "https://kentcdodds.com/blog"
+    },
+    {
+      "title": "Announcing TypeScript 6.0 RC",
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-6-0-rc/",
+      "date": "2026-03-06T19:13:14.000Z",
+      "source": "TypeScript blog",
+      "sourceUrl": "https://devblogs.microsoft.com/typescript/"
+    },
+    {
+      "title": "The virtuous circle",
+      "url": "https://roe.dev/blog/virtuous-circle",
+      "date": "2026-03-03T00:00:00.000Z",
+      "source": "Daniel Roe",
+      "sourceUrl": "https://roe.dev"
+    },
+    {
+      "title": "External import maps, today!",
+      "url": "https://lea.verou.me/blog/2026/external-import-maps-today/",
+      "date": "2026-03-02T00:00:00.000Z",
+      "source": "Lea Verou",
+      "sourceUrl": "https://lea.verou.me"
+    },
+    {
+      "title": "The React Foundation: A New Home for React Hosted by the Linux Foundation",
+      "url": "https://react.dev/blog/2026/02/24/the-react-foundation",
+      "date": "2026-02-24T00:00:00.000Z",
+      "source": "React blog",
+      "sourceUrl": "https://react.dev/blog"
+    },
+    {
+      "title": "Building Semantic Search on my Content",
+      "url": "https://kentcdodds.com/blog/building-semantic-search-on-my-content",
+      "date": "2026-02-24T00:00:00.000Z",
       "source": "Kent C. Dodds",
       "sourceUrl": "https://kentcdodds.com/blog"
     }
